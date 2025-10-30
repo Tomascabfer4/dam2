@@ -1,0 +1,85 @@
+﻿<Window
+    x:Class="Ejercicio04.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:Ejercicio04"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <Grid>
+        <TextBox
+            x:Name="datosClientes"
+            Width="390"
+            Height="371"
+            Margin="400,53,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            TextWrapping="Wrap" />
+        <Label
+            x:Name="lblClientes"
+            Width="94"
+            Margin="548,10,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Content="CLIENTES"
+            FontSize="20" />
+        <Button
+            x:Name="buscaCliente"
+            Width="185"
+            Height="50"
+            Margin="30,125,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Content="BUSCAR CLIENTE"
+            FontSize="18" />
+        <Button
+            x:Name="agregarCliente"
+            Width="185"
+            Height="50"
+            Margin="30,0,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Center"
+            Content="AGREGAR CLIENTE"
+            FontSize="18" />
+        <Button
+            x:Name="eliminarCliente"
+            Width="185"
+            Height="50"
+            Margin="30,259,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Content="ELIMINAR CLIENTE"
+            FontSize="18" />
+        <Button
+            x:Name="modificarCliente"
+            Width="185"
+            Height="50"
+            Margin="30,328,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Content="MODIFICAR CLIENTE"
+            FontSize="18" />
+        <Button
+            x:Name="cargaCliente"
+            Width="185"
+            Height="50"
+            Margin="30,53,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Content="CARGAR CLIENTES"
+            FontSize="18" Click="cargaCliente_Click" />
+        <Button
+            x:Name="elegirRuta"
+            Width="152"
+            Height="50"
+            Margin="232,0,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Center"
+            Content="ELEGIR RUTA"
+            FontSize="18" Click="elegirRuta_Click" />
+
+    </Grid>
+</Window>

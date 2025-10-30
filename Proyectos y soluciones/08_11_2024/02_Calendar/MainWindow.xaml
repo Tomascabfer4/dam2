@@ -1,0 +1,48 @@
+﻿<Window
+    x:Class="_02_Calendar.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:_02_Calendar"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <Grid>
+        <Calendar
+            x:Name="CalendarExample"
+            Width="180"
+            Height="170"
+            Margin="50,50"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            DisplayMode="Month"
+            SelectionMode="MultipleRange">
+            <Calendar.BlackoutDates>
+                <CalendarDateRange End="11/10/2024" Start="11/1/2024" />
+                <CalendarDateRange End="11/30/2024" Start="11/20/2024" />
+            </Calendar.BlackoutDates>
+        </Calendar>
+
+        <Calendar
+            x:Name="CalendarExample2"
+            Width="200"
+            Height="220"
+            Margin="50,50"
+            HorizontalAlignment="Right"
+            VerticalAlignment="Top"
+            DisplayDate="7/10/2021"
+            DisplayDateEnd="7/20/2021"
+            DisplayDateStart="7/10/2021"
+            DisplayMode="Month"
+            SelectedDatesChanged="CalendarExample_SelectedDatesChanged"
+            SelectionMode="MultipleRange" />
+        <TextBlock
+            x:Name="TextBlockSelectedDate"
+            Width="200"
+            Height="20"
+            Margin="35,200,0,0" />
+
+    </Grid>
+</Window>

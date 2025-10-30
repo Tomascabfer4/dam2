@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Biblioteca>
+  <Libro codigo="2">
+    <Titulo>qwer</Titulo>
+    <Autor>asdf</Autor>
+  </Libro>
+  <Libro codigo="2">
+    <Titulo>req</Titulo>
+    <Autor>qwre</Autor>
+  </Libro>
+  <Libro codigo="2">
+    <Titulo>req</Titulo>
+    <Autor>qwre</Autor>
+  </Libro>
+  <Libro codigo="">
+    <Titulo></Titulo>
+    <Autor></Autor>
+  </Libro>
+  <Libro codigo="">
+    <Titulo></Titulo>
+    <Autor></Autor>
+  </Libro>
+  <Libro codigo="">
+    <Titulo></Titulo>
+    <Autor></Autor>
+  </Libro>
+  <Libro codigo="43554">
+    <Titulo>Macacos</Titulo>
+    <Autor>MACACO VAZQUEZ</Autor>
+  </Libro>
+</Biblioteca>

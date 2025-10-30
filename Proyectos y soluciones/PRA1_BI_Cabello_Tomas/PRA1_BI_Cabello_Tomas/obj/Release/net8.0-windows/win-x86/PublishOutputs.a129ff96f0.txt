@@ -1,0 +1,7 @@
+F:\Desktop\PRA1_BI_Cabello_Tomas\PRA1_BI_Cabello_Tomas\bin\Release\net8.0-windows\publish\win-x86\PRA1_BI_Cabello_Tomas.pdb
+F:\Desktop\PRA1_BI_Cabello_Tomas\PRA1_BI_Cabello_Tomas\bin\Release\net8.0-windows\publish\win-x86\D3DCompiler_47_cor3.dll
+F:\Desktop\PRA1_BI_Cabello_Tomas\PRA1_BI_Cabello_Tomas\bin\Release\net8.0-windows\publish\win-x86\PenImc_cor3.dll
+F:\Desktop\PRA1_BI_Cabello_Tomas\PRA1_BI_Cabello_Tomas\bin\Release\net8.0-windows\publish\win-x86\PresentationNative_cor3.dll
+F:\Desktop\PRA1_BI_Cabello_Tomas\PRA1_BI_Cabello_Tomas\bin\Release\net8.0-windows\publish\win-x86\vcruntime140_cor3.dll
+F:\Desktop\PRA1_BI_Cabello_Tomas\PRA1_BI_Cabello_Tomas\bin\Release\net8.0-windows\publish\win-x86\wpfgfx_cor3.dll
+F:\Desktop\PRA1_BI_Cabello_Tomas\PRA1_BI_Cabello_Tomas\bin\Release\net8.0-windows\publish\win-x86\PRA1_BI_Cabello_Tomas.exe

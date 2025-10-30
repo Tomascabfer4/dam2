@@ -1,0 +1,65 @@
+﻿<Window
+    x:Class="Ejercicio01.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:Ejercicio01"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <Grid>
+        <Label
+            x:Name="fondo"
+            Background="OrangeRed"
+            BorderBrush="Fuchsia"
+            BorderThickness="10" />
+        <Button
+            x:Name="BotonBusqueda"
+            Width="112"
+            Height="62"
+            Margin="0,76,0,0"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Top"
+            Click="BuscarArchivo"
+            Content="Buscar Archivo" />
+        <Button
+            x:Name="StreamReader"
+            Width="101"
+            Height="53"
+            Margin="134,255,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Click="StreamReader_Click"
+            Content="Método 1&#xD;&#xA;(StreamReader)" />
+        <Button
+            x:Name="FileReadAllText"
+            Width="101"
+            Height="53"
+            Margin="280,255,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Click="FileReadAllText_Click"
+            Content="Método 2&#xD;&#xA;(File.ReadAllText)" />
+        <Button
+            x:Name="FileReadAllLines"
+            Width="101"
+            Height="53"
+            Margin="420,255,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Click="FileReadAllLines_Click"
+            Content="Método 3&#xA;(File.ReadAllLines)" />
+        <Button
+            x:Name="FileReadLines"
+            Width="101"
+            Height="53"
+            Margin="564,255,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Click="FileReadLines_Click"
+            Content="Método 4&#xA;(File.ReadLines)" />
+
+    </Grid>
+</Window>

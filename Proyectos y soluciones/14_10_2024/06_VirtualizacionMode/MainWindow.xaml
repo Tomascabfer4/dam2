@@ -1,0 +1,32 @@
+﻿<Window
+    x:Class="_06_VirtualizacionMode.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:_06_VirtualizacionMode"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <StackPanel x:Name="PanelRoot">
+        <ListBox
+            x:Name="listBoxParent"
+            Width="400"
+            Height="193.333"
+            Margin="20,20,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Background="#FFF5BDBD"
+            VirtualizingStackPanel.VirtualizationMode="Recycling" />
+        <Button
+            x:Name="ButtonLoad"
+            Width="120"
+            Height="29"
+            Margin="20,18.666,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Click="LoadDataButton_Click"
+            Content="Load Data" />
+    </StackPanel>
+</Window>

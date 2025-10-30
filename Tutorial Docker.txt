@@ -1,0 +1,159 @@
+docker build -t api-coches .
+docker : #0 building with "desktop-linux" instance using docker driver
+En línea: 1 Carácter: 1
++ docker build -t api-coches .
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (#0 building wit...g docker driver:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.18kB 0.1s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for mcr.microsoft.com/dotnet/sdk:8.0
+#2 DONE 0.8s
+
+#3 [internal] load metadata for mcr.microsoft.com/dotnet/aspnet:8.0
+#3 DONE 0.8s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 DONE 0.0s
+
+#6 [base 1/2] FROM mcr.microsoft.com/dotnet/aspnet:8.0@sha256:e223bd5d93b3042215c7aed59568933631121f7ff4f5268a5092ab54a7e20136
+#6 resolve mcr.microsoft.com/dotnet/aspnet:8.0@sha256:e223bd5d93b3042215c7aed59568933631121f7ff4f5268a5092ab54a7e20136 0.1s done
+#6 DONE 0.2s
+
+#7 [build 1/7] FROM mcr.microsoft.com/dotnet/sdk:8.0@sha256:483d6f3faa583c93d522c4ca9ee54e08e535cb112dceb252b2fbb7ef94839cc8
+#7 resolve mcr.microsoft.com/dotnet/sdk:8.0@sha256:483d6f3faa583c93d522c4ca9ee54e08e535cb112dceb252b2fbb7ef94839cc8 0.1s done
+#7 DONE 0.2s
+
+#5 [internal] load build context
+#5 transferring context: 28.16MB 4.7s
+#5 transferring context: 54.54MB 9.8s
+#5 transferring context: 56.92MB 10.7s done
+#5 DONE 10.7s
+
+#8 [build 2/7] WORKDIR /src
+#8 CACHED
+
+#9 [build 3/7] COPY API_COCHES.csproj ./API_COCHES.csproj
+#9 CACHED
+
+#10 [build 4/7] RUN dotnet restore "./API_COCHES.csproj"
+#10 CACHED
+
+#11 [build 5/7] COPY . .
+#11 DONE 0.8s
+
+#12 [build 6/7] WORKDIR /src
+#12 DONE 0.1s
+
+#13 [build 7/7] RUN dotnet build "./API_COCHES.csproj" -c Release -o /app/build
+#13 4.708   Determining projects to restore...
+#13 8.444   Restored /src/API_COCHES.csproj (in 2.1 sec).
+#13 21.67 /src/Modelos/NeondbContext.cs(21,10): warning CS1030: #warning: 'To protect potentially sensitive information in your connection string, you should move it 
+out of source code. You can avoid scaffolding the connection string by using the Name= syntax to read it from configuration - see 
+https://go.microsoft.com/fwlink/?linkid=2131148. For more guidance on storing connection strings, see https://go.microsoft.com/fwlink/?LinkId=723263.' 
+[/src/API_COCHES.csproj]
+#13 22.80   API_COCHES -> /app/build/API_COCHES.dll
+#13 22.85 
+#13 22.85 Build succeeded.
+#13 22.85 
+#13 22.85 /src/Modelos/NeondbContext.cs(21,10): warning CS1030: #warning: 'To protect potentially sensitive information in your connection string, you should move it 
+out of source code. You can avoid scaffolding the connection string by using the Name= syntax to read it from configuration - see 
+https://go.microsoft.com/fwlink/?linkid=2131148. For more guidance on storing connection strings, see https://go.microsoft.com/fwlink/?LinkId=723263.' 
+[/src/API_COCHES.csproj]
+#13 22.85     1 Warning(s)
+#13 22.85     0 Error(s)
+#13 22.86 
+#13 22.86 Time Elapsed 00:00:20.57
+#13 DONE 23.0s
+
+#14 [publish 1/1] RUN dotnet publish "./API_COCHES.csproj" -c Release -o /app/publish /p:UseAppHost=false
+#14 3.568   Determining projects to restore...
+#14 4.548   All projects are up-to-date for restore.
+#14 6.020   API_COCHES -> /src/bin/Release/net8.0/API_COCHES.dll
+#14 6.827   API_COCHES -> /app/publish/
+#14 DONE 7.0s
+
+#15 [base 2/2] WORKDIR /app
+#15 CACHED
+
+#16 [final 1/2] WORKDIR /app
+#16 CACHED
+
+#17 [final 2/2] COPY --from=publish /app/publish .
+#17 DONE 0.3s
+
+#18 exporting to image
+#18 exporting layers
+#18 exporting layers 4.0s done
+#18 exporting manifest sha256:ff12bbcf7ae0400b9bc2d133e6eb5970d9733a8118b1067386b42ab5d8911bca 0.0s done
+#18 exporting config sha256:bd8eb48e423ae944cfd6df7db3a718db19b5d6748620e213a7b3793e3d691569 0.0s done
+#18 exporting attestation manifest sha256:2205b2ed18e8b946d51916af4e04662b911d7a78ebfd1bf23f1e0dd8d097622e 0.0s done
+#18 exporting manifest list sha256:4b4cc26dd08dead839118b9ef3e0f8daf6fd4d9f77e59b7cc24d697bda0dc786
+#18 exporting manifest list sha256:4b4cc26dd08dead839118b9ef3e0f8daf6fd4d9f77e59b7cc24d697bda0dc786 0.0s done
+#18 naming to docker.io/library/api-coches:latest done
+#18 unpacking to docker.io/library/api-coches:latest
+#18 unpacking to docker.io/library/api-coches:latest 1.0s done
+#18 DONE 5.2s
+PM> docker run -d -p 80:80 --name api-coches api-coches
+a2ca46c5ab973af2190af04d20ff1939b592033d5efaf88a107cfb3d531a07ed
+PM> git init
+Initialized empty Git repository in C:/Users/TOMY/source/repos/API_COCHES/API_COCHES/.git/
+PM> git add .
+PM> git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+	new file:   .gitignore
+	new file:   API_COCHES.csproj
+	new file:   API_COCHES.http
+	new file:   Controllers/CochesController.cs
+	new file:   Controllers/WeatherForecastController.cs
+	new file:   Dockerfile
+	new file:   Modelos/Coche.cs
+	new file:   Modelos/NeondbContext.cs
+	new file:   Program.cs
+	new file:   Properties/launchSettings.json
+	new file:   WeatherForecast.cs
+	new file:   appsettings.Development.json
+	new file:   appsettings.json
+
+PM> git commit -m "Primer Envio"
+[master (root-commit) 362adf3] Primer Envio
+ 13 files changed, 1030 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 API_COCHES.csproj
+ create mode 100644 API_COCHES.http
+ create mode 100644 Controllers/CochesController.cs
+ create mode 100644 Controllers/WeatherForecastController.cs
+ create mode 100644 Dockerfile
+ create mode 100644 Modelos/Coche.cs
+ create mode 100644 Modelos/NeondbContext.cs
+ create mode 100644 Program.cs
+ create mode 100644 Properties/launchSettings.json
+ create mode 100644 WeatherForecast.cs
+ create mode 100644 appsettings.Development.json
+ create mode 100644 appsettings.json
+PM> git branch -M main
+PM> git remote add origin https://github.com/Tomascabfer4/ApiCoches.git
+PM> git push -u origin main
+branch 'main' set up to track 'origin/main'.
+git : To https://github.com/Tomascabfer4/ApiCoches.git
+En línea: 1 Carácter: 1
++ git push -u origin main
++ ~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...4/ApiCoches.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ * [new branch]      main -> main
+PM> 

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "01.XAMLFileBrowser", "01.XAMLFileBrowser\01.XAMLFileBrowser.csproj", "{60813BE6-7D7F-4CDA-96D9-948E481333E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "02.XamlFileBrowserHostSample", "02.XamlFileBrowserHostSample\02.XamlFileBrowserHostSample.csproj", "{4F295299-DBBA-406A-985A-05FDBDCB29A6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{60813BE6-7D7F-4CDA-96D9-948E481333E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60813BE6-7D7F-4CDA-96D9-948E481333E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60813BE6-7D7F-4CDA-96D9-948E481333E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60813BE6-7D7F-4CDA-96D9-948E481333E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4F295299-DBBA-406A-985A-05FDBDCB29A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F295299-DBBA-406A-985A-05FDBDCB29A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F295299-DBBA-406A-985A-05FDBDCB29A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F295299-DBBA-406A-985A-05FDBDCB29A6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F2CC95D5-3D45-4D69-B17B-75C817C12C55}
+	EndGlobalSection
+EndGlobal

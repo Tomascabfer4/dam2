@@ -1,0 +1,41 @@
+﻿<Window
+    x:Class="_03_StackPanel.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:_03_StackPanel"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <StackPanel x:Name="StackPanelOuter" Background="LightGray">
+        <Button
+            Name="ButtonFirst"
+            Width="150"
+            Height="50"
+            HorizontalAlignment="Left"
+            Background="LightBlue"
+            Content="Left Aligned" />
+        <Button
+            x:Name="ButtonSecond"
+            Width="150"
+            Height="50"
+            HorizontalAlignment="Center"
+            Background="LightGreen"
+            Content="Center Aligned" />
+        <Button
+            x:Name="ButtonThird"
+            Width="150"
+            Height="50"
+            HorizontalAlignment="Right"
+            Background="LightCyan"
+            Content="Right Aligned" />
+        <Button
+            Name="ButtonFourth"
+            Height="50"
+            HorizontalAlignment="Stretch"
+            Background="LightPink"
+            Content="Stretch Aligned" />
+    </StackPanel>
+</Window>

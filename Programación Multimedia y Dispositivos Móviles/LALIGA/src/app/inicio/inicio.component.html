@@ -1,0 +1,14 @@
+<div class="container" style="display: flex; justify-content: center; align-items: center;">
+  <br/>
+  <img src="assets/logo.JPG" style="width: 40%; margin-top: 10px;" />
+</div>
+<div *ngIf="equipos.length > 0; else sinDatos">
+  <ul> 
+      <li *ngFor="let equipo of equipos"> 
+          <strong>{{equipo.id_equipo}} {{equipo.nombre}} {{equipo.ciudad}} {{equipo.pais}} {{equipo.escudo}}</strong>
+      </li> 
+  </ul>
+</div>
+<ng-template #sinDatos>
+  <p>No hay datos disponibles</p>
+</ng-template>

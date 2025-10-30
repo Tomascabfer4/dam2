@@ -1,0 +1,44 @@
+﻿<Window
+    x:Class="_02_LayoutInformation.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:_02_LayoutInformation"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="15cm"
+    Height="10cm"
+    mc:Ignorable="d">
+    <Grid
+        x:Name="gridPrincipal"
+        Width="8cm"
+        Height="5cm">
+        <TextBlock
+            x:Name="textBlock1"
+            Width="6cm"
+            Height="2.5cm"
+            Margin="0,30,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Background="{DynamicResource {x:Static SystemColors.ActiveCaptionBrushKey}}"
+            TextWrapping="Wrap" />
+        <Button
+            x:Name="button1"
+            Width="165"
+            Margin="0,0,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Click="button1_Click"
+            Content="Información del Layout" />
+        <Ellipse
+            x:Name="circulo"
+            Width="2.5cm"
+            Height="2.5cm"
+            Margin="0,130,0,0"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Top"
+            Fill="Red"
+            Stroke="Black" />
+
+    </Grid>
+</Window>

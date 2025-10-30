@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>_01_Icono</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="icons8-logotipo-de-c-plus-plus-32.ico" />
+    <None Remove="Resources\icons8-logotipo-de-c-plus-plus-32.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="icons8-logotipo-de-c-plus-plus-32.ico" />
+    <Resource Include="Resources\icons8-logotipo-de-c-plus-plus-32.ico">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+  </ItemGroup>
+
+</Project>

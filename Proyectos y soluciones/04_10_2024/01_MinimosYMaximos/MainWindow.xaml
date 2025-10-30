@@ -1,0 +1,40 @@
+﻿<Window
+    x:Class="_01_MinimosYMaximos.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:_01_MinimosYMaximos"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    x:Name="Ventana"
+    Title="MainWindow"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <Grid x:Name="GridMain">
+        <Rectangle
+            x:Name="SizeRectangle"
+            Width="2cm"
+            Height="2cm"
+            MinWidth="3cm"
+            MinHeight="1cm"
+            MaxWidth="3cm"
+            MaxHeight="3cm"
+            Fill="LightBlue" />
+        <TextBlock
+            x:Name="textBlock1"
+            Width="350"
+            Height="160"
+            Margin="0,20,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Text="Hola" />
+        <Button
+            x:Name="button1"
+            Margin="0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Click="button1_Click"
+            Content="Información" />
+
+    </Grid>
+</Window>

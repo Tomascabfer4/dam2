@@ -1,0 +1,16 @@
+C:\Users\tomas\source\repos\CuadroeImagen\01.CuadroeImagen\obj\Debug\net8.0-windows\UserControl1.g.cs
+C:\Users\tomas\source\repos\CuadroeImagen\01.CuadroeImagen\obj\Debug\net8.0-windows\01.CuadroeImagen_MarkupCompile.cache
+C:\Users\tomas\source\repos\CuadroeImagen\01.CuadroeImagen\obj\Debug\net8.0-windows\01.CuadroeImagen_MarkupCompile.lref
+C:\Users\tomas\source\repos\CuadroeImagen\01.CuadroeImagen\bin\Debug\net8.0-windows\01.CuadroeImagen.deps.json
+C:\Users\tomas\source\repos\CuadroeImagen\01.CuadroeImagen\bin\Debug\net8.0-windows\01.CuadroeImagen.dll
+C:\Users\tomas\source\repos\CuadroeImagen\01.CuadroeImagen\bin\Debug\net8.0-windows\01.CuadroeImagen.pdb
+C:\Users\tomas\source\repos\CuadroeImagen\01.CuadroeImagen\obj\Debug\net8.0-windows\UserControl1.baml
+C:\Users\tomas\source\repos\CuadroeImagen\01.CuadroeImagen\obj\Debug\net8.0-windows\01.CuadroeImagen.g.resources
+C:\Users\tomas\source\repos\CuadroeImagen\01.CuadroeImagen\obj\Debug\net8.0-windows\01.CuadroeImagen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tomas\source\repos\CuadroeImagen\01.CuadroeImagen\obj\Debug\net8.0-windows\01.CuadroeImagen.AssemblyInfoInputs.cache
+C:\Users\tomas\source\repos\CuadroeImagen\01.CuadroeImagen\obj\Debug\net8.0-windows\01.CuadroeImagen.AssemblyInfo.cs
+C:\Users\tomas\source\repos\CuadroeImagen\01.CuadroeImagen\obj\Debug\net8.0-windows\01.CuadroeImagen.csproj.CoreCompileInputs.cache
+C:\Users\tomas\source\repos\CuadroeImagen\01.CuadroeImagen\obj\Debug\net8.0-windows\01.CuadroeImagen.dll
+C:\Users\tomas\source\repos\CuadroeImagen\01.CuadroeImagen\obj\Debug\net8.0-windows\refint\01.CuadroeImagen.dll
+C:\Users\tomas\source\repos\CuadroeImagen\01.CuadroeImagen\obj\Debug\net8.0-windows\01.CuadroeImagen.pdb
+C:\Users\tomas\source\repos\CuadroeImagen\01.CuadroeImagen\obj\Debug\net8.0-windows\ref\01.CuadroeImagen.dll

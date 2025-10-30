@@ -1,0 +1,29 @@
+﻿<Window
+    x:Class="_02_DatePicker.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:_02_DatePicker"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <Grid>
+        <DatePicker
+            x:Name="DatePickerExample"
+            Width="115"
+            Height="25"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            DisplayDate="10/11/2024"
+            IsDropDownOpen="True">
+            <DatePicker.BlackoutDates>
+                <CalendarDateRange End="10/9/2024" Start="10/1/2024" />
+                <CalendarDateRange End="10/10/2024" Start="10/10/2024" />
+                <CalendarDateRange End="10/17/2024" Start="10/17/2024" />
+                <CalendarDateRange End="10/24/2024" Start="10/24/2024" />
+            </DatePicker.BlackoutDates>
+        </DatePicker>
+    </Grid>
+</Window>

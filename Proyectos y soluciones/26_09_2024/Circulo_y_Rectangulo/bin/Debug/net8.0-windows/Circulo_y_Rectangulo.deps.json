@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Circulo_y_Rectangulo/1.0.0": {
+        "runtime": {
+          "Circulo_y_Rectangulo.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Circulo_y_Rectangulo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

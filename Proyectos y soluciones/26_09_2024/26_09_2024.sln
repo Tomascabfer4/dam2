@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Circulo_y_Rectangulo", "Circulo_y_Rectangulo\Circulo_y_Rectangulo.csproj", "{2D85313B-923D-4E92-B8C8-F8009D117D01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ejercicio01", "Ejercicio01\Ejercicio01.csproj", "{122477FB-FE6A-43D8-AEC7-3DAC65CAD8FF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2D85313B-923D-4E92-B8C8-F8009D117D01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2D85313B-923D-4E92-B8C8-F8009D117D01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2D85313B-923D-4E92-B8C8-F8009D117D01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2D85313B-923D-4E92-B8C8-F8009D117D01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{122477FB-FE6A-43D8-AEC7-3DAC65CAD8FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{122477FB-FE6A-43D8-AEC7-3DAC65CAD8FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{122477FB-FE6A-43D8-AEC7-3DAC65CAD8FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{122477FB-FE6A-43D8-AEC7-3DAC65CAD8FF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9BF0F924-8CEB-4087-BEF6-0672D59D2515}
+	EndGlobalSection
+EndGlobal

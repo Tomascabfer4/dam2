@@ -1,0 +1,103 @@
+﻿<Window
+    x:Class="_03_ComboBoxPersonalizado.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:_03_ComboBoxPersonalizado"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="400"
+    Height="250"
+    Icon="Recursos\logo_blanco.ico"
+    mc:Ignorable="d">
+    <Grid>
+        <ComboBox
+            x:Name="ComboBoxBeverages"
+            Width="200"
+            Height="30"
+            Background="LightCoral"
+            FontFamily="Verdana"
+            FontSize="12"
+            FontWeight="Bold">
+            <ComboBoxItem
+                x:Name="ComboBoxItemCoffee"
+                Background="White"
+                FontFamily="Verdana"
+                FontSize="12"
+                FontWeight="Bold"
+                IsSelected="True">
+                <CheckBox Name="CheckBoxCoffee">
+                    <StackPanel Orientation="Horizontal">
+                        <Image Height="30" Source="Recursos/cafe.png" />
+                        <TextBlock Text="Coffee" />
+                    </StackPanel>
+                </CheckBox>
+            </ComboBoxItem>
+            <ComboBoxItem
+                x:Name="ComboBoxItemTea"
+                Background="LightGray"
+                FontFamily="Georgia"
+                FontSize="14"
+                FontWeight="Bold">
+                <CheckBox Name="CheckBoxTea">
+                    <StackPanel Orientation="Horizontal">
+                        <Image Height="30" Source="Recursos/Tea.png" />
+                        <TextBlock Text="Tea" />
+                    </StackPanel>
+                </CheckBox>
+            </ComboBoxItem>
+            <ComboBoxItem
+                x:Name="ComboBoxItemOJ"
+                Background="LightBlue"
+                FontFamily="Verdana"
+                FontSize="12"
+                FontWeight="Bold">
+                <CheckBox Name="CoffieCheckBox">
+                    <StackPanel Orientation="Horizontal">
+                        <Image Height="30" Source="Recursos/Cerveza.png" />
+                        <TextBlock Text="Beer" />
+                    </StackPanel>
+                </CheckBox>
+            </ComboBoxItem>
+            <ComboBoxItem
+                x:Name="ComboBoxItemMilk"
+                Background="LightGreen"
+                FontFamily="Georgia"
+                FontSize="14"
+                FontWeight="Bold">
+                <CheckBox Name="CheckBoxMilk">
+                    <StackPanel Orientation="Horizontal">
+                        <Image Height="30" Source="Recursos/Leche.png" />
+                        <TextBlock Text="Milk" />
+                    </StackPanel>
+                </CheckBox>
+            </ComboBoxItem>
+            <ComboBoxItem
+                x:Name="ComboBoxItemIcedTea"
+                Background="LightBlue"
+                FontFamily="Verdana"
+                FontSize="12"
+                FontWeight="Bold">
+                <CheckBox Name="CheckBoxIcedTea">
+                    <StackPanel Orientation="Horizontal">
+                        <Image Height="30" Source="Recursos/Vino.png" />
+                        <TextBlock Text="Wine" />
+                    </StackPanel>
+                </CheckBox>
+            </ComboBoxItem>
+            <ComboBoxItem
+                x:Name="ComboBoxItemMangoShake"
+                Background="LightSlateGray"
+                FontFamily="Georgia"
+                FontSize="14"
+                FontWeight="Bold">
+                <CheckBox Name="CheckBoxMangoShake">
+                    <StackPanel Orientation="Horizontal">
+                        <Image Height="30" Source="Recursos/Coco.png" />
+                        <TextBlock Text="Coco" />
+                    </StackPanel>
+                </CheckBox>
+            </ComboBoxItem>
+        </ComboBox>
+    </Grid>
+</Window>

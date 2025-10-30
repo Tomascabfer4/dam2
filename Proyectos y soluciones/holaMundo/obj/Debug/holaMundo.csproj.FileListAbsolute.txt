@@ -1,0 +1,15 @@
+C:\Users\tomas\source\repos\holaMundo\bin\Debug\holaMundo.exe.config
+C:\Users\tomas\source\repos\holaMundo\bin\Debug\holaMundo.exe
+C:\Users\tomas\source\repos\holaMundo\bin\Debug\holaMundo.pdb
+C:\Users\tomas\source\repos\holaMundo\obj\Debug\holaMundo.csproj.AssemblyReference.cache
+C:\Users\tomas\source\repos\holaMundo\obj\Debug\MainWindow.g.cs
+C:\Users\tomas\source\repos\holaMundo\obj\Debug\App.g.cs
+C:\Users\tomas\source\repos\holaMundo\obj\Debug\holaMundo_MarkupCompile.cache
+C:\Users\tomas\source\repos\holaMundo\obj\Debug\holaMundo_MarkupCompile.lref
+C:\Users\tomas\source\repos\holaMundo\obj\Debug\MainWindow.baml
+C:\Users\tomas\source\repos\holaMundo\obj\Debug\holaMundo.g.resources
+C:\Users\tomas\source\repos\holaMundo\obj\Debug\holaMundo.Properties.Resources.resources
+C:\Users\tomas\source\repos\holaMundo\obj\Debug\holaMundo.csproj.GenerateResource.cache
+C:\Users\tomas\source\repos\holaMundo\obj\Debug\holaMundo.csproj.CoreCompileInputs.cache
+C:\Users\tomas\source\repos\holaMundo\obj\Debug\holaMundo.exe
+C:\Users\tomas\source\repos\holaMundo\obj\Debug\holaMundo.pdb

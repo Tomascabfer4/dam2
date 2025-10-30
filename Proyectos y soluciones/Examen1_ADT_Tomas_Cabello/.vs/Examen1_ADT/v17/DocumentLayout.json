@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tomas\\source\\repos\\Examen1_ADT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C23C042B-F830-4E36-9CE4-F35692750B2E}|Examen1911\\Examen1911.csproj|c:\\users\\tomas\\source\\repos\\examen1_adt\\examen1911\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C23C042B-F830-4E36-9CE4-F35692750B2E}|Examen1911\\Examen1911.csproj|solutionrelative:examen1911\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C23C042B-F830-4E36-9CE4-F35692750B2E}|Examen1911\\Examen1911.csproj|c:\\users\\tomas\\source\\repos\\examen1_adt\\examen1911\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C23C042B-F830-4E36-9CE4-F35692750B2E}|Examen1911\\Examen1911.csproj|solutionrelative:examen1911\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tomas\\Desktop\\recursos\\json1.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C23C042B-F830-4E36-9CE4-F35692750B2E}|Examen1911\\Examen1911.csproj|c:\\users\\tomas\\source\\repos\\examen1_adt\\examen1911\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C23C042B-F830-4E36-9CE4-F35692750B2E}|Examen1911\\Examen1911.csproj|solutionrelative:examen1911\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Examen1_ADT\\Examen1911\\Alumno.cs",
+              "RelativeDocumentMoniker": "Examen1911\\Alumno.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\Examen1_ADT\\Examen1911\\Alumno.cs",
+              "RelativeToolTip": "Examen1911\\Alumno.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T18:35:00.918Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "json1.json",
+              "DocumentMoniker": "C:\\Users\\tomas\\Desktop\\recursos\\json1.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\recursos\\json1.json",
+              "ToolTip": "C:\\Users\\tomas\\Desktop\\recursos\\json1.json",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\recursos\\json1.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-11-19T19:29:35.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Examen1_ADT\\Examen1911\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Examen1911\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\Examen1_ADT\\Examen1911\\MainWindow.xaml",
+              "RelativeToolTip": "Examen1911\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-19T18:10:17.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Examen1_ADT\\Examen1911\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Examen1911\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\Examen1_ADT\\Examen1911\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Examen1911\\MainWindow.xaml.cs",
+              "ViewState": "AgIAANIAAAAAAAAAAAAYwNwAAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T18:10:15.243Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

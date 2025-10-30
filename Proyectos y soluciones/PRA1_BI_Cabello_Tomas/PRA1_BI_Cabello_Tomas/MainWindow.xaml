@@ -1,0 +1,233 @@
+﻿<Window
+    x:Class="PRA1_BI_Cabello_Tomas.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:PRA1_BI_Cabello_Tomas"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="Calculadora"
+    MinWidth="335"
+    MinHeight="509"
+    MaxWidth="335"
+    MaxHeight="509"
+    Background="WhiteSmoke"
+    Icon="/icons8-calculadora-de-manzana-48.ico"
+    mc:Ignorable="d">
+    <Window.Resources>
+        <!--En los siguientes estilos se definen propiedades para tratar el borde
+        de los botones y el estilo de los mismos, se utiliza la propiedad 
+        TemplateBinding que coge el valor que ya se ha definido en otro lugar
+        del componente, tambien se ha utilizado un disparador para que cuando
+        el cursor se posiciona encima de alguno de estos el color del fondo
+        cambiara a rojo.-->
+        <Style x:Key="EstiloBotones" TargetType="Button">
+            <Setter Property="Width" Value="80.1" />
+            <Setter Property="Height" Value="70" />
+            <Setter Property="FontFamily" Value="Segoe UI Semibold" />
+            <Setter Property="FontSize" Value="20" />
+            <Setter Property="Background" Value="White" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border
+                            Margin="2,2,2,2"
+                            Background="{TemplateBinding Background}"
+                            BorderBrush="gray"
+                            BorderThickness="0.5"
+                            CornerRadius="5">
+                            <ContentPresenter
+                                x:Name="contenido"
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center"
+                                Content="{TemplateBinding Content}"
+                                ContentSource="" />
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="IndianRed" />
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Window.Resources>
+    <!--Definimos el grid principal con dos columnas,arriba para el textbox
+        y abajo para el resto de botones-->
+    <Grid x:Name="InternalGrid">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="126.5" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <!-- En este grid se define el textBox en la primera columna del principal-->
+        <Grid x:Name="primeraFila" Grid.Row="0">
+            <TextBox
+                x:Name="Pantalla"
+                Width="300"
+                Height="50"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                HorizontalContentAlignment="Right"
+                VerticalContentAlignment="Center"
+                Background="WhiteSmoke"
+                BorderBrush="Transparent"
+                BorderThickness="3"
+                FontFamily="Segoe UI Semibold"
+                FontSize="30"
+                IsEnabled="False"
+                IsReadOnly="True" />
+        </Grid>
+        <!--En este segundo grid se definen filas para cada fila de botones,
+            cada fila contiene un dockpanel que posiciona de manera correcta
+            los botones en el mismo dockpanel -->
+        <Grid x:Name="segundoFila" Grid.Row="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="68.5" />
+                <RowDefinition Height="68.5" />
+                <RowDefinition Height="68.5" />
+                <RowDefinition Height="68.5" />
+                <RowDefinition Height="68.5" />
+            </Grid.RowDefinitions>
+            <DockPanel x:Name="arriba" Grid.Row="0">
+                <!--  El margin aqui especificado simplemente es para que se alinee con los demas botones  -->
+                <Button
+                    x:Name="Limpiar"
+                    Margin="0.5,0,0,0"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="Limpiar_Click"
+                    Content="Limpiar"
+                    Style="{StaticResource EstiloBotones}" />
+                <!--  El margin aqui especificado simplemente es para que se alinee con los demas botones  -->
+                <Button
+                    x:Name="Dividir"
+                    Margin="0,0,0.5,0"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Center"
+                    Click="Dividir_Click"
+                    Content="/"
+                    Style="{StaticResource EstiloBotones}" />
+            </DockPanel>
+            <DockPanel x:Name="segundosBotones" Grid.Row="1">
+                <Button
+                    x:Name="uno"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="uno_Click"
+                    Content="1"
+                    Style="{StaticResource EstiloBotones}" />
+                <Button
+                    x:Name="dos"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="dos_Click"
+                    Content="2"
+                    Style="{StaticResource EstiloBotones}" />
+                <Button
+                    x:Name="tres"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="tres_Click"
+                    Content="3"
+                    Style="{StaticResource EstiloBotones}" />
+                <Button
+                    x:Name="multiplicar"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="multiplicar_Click"
+                    Content="x"
+                    Style="{StaticResource EstiloBotones}" />
+            </DockPanel>
+            <DockPanel x:Name="tercerosBotones" Grid.Row="2">
+                <Button
+                    x:Name="cuatro"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="cuatro_Click"
+                    Content="4"
+                    Style="{StaticResource EstiloBotones}" />
+                <Button
+                    x:Name="cinco"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="cinco_Click"
+                    Content="5"
+                    Style="{StaticResource EstiloBotones}" />
+                <Button
+                    x:Name="seis"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="seis_Click"
+                    Content="6"
+                    Style="{StaticResource EstiloBotones}" />
+                <Button
+                    x:Name="resta"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="resta_Click"
+                    Content="-"
+                    Style="{StaticResource EstiloBotones}" />
+            </DockPanel>
+            <DockPanel x:Name="cuartosBotones" Grid.Row="3">
+                <Button
+                    x:Name="siete"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="siete_Click"
+                    Content="7"
+                    Style="{StaticResource EstiloBotones}" />
+                <Button
+                    x:Name="ocho"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="ocho_Click"
+                    Content="8"
+                    Style="{StaticResource EstiloBotones}" />
+                <Button
+                    x:Name="nueve"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="nueve_Click"
+                    Content="9"
+                    Style="{StaticResource EstiloBotones}" />
+                <Button
+                    x:Name="mas"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="mas_Click"
+                    Content="+"
+                    Style="{StaticResource EstiloBotones}" />
+            </DockPanel>
+            <DockPanel x:Name="quintosBotones" Grid.Row="4">
+                <Button
+                    x:Name="masmenos"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="masmenos_Click"
+                    Content="+/-"
+                    Style="{StaticResource EstiloBotones}" />
+                <Button
+                    x:Name="cero"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="cero_Click"
+                    Content="0"
+                    Style="{StaticResource EstiloBotones}" />
+                <Button
+                    x:Name="coma"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="coma_Click"
+                    Content=","
+                    Style="{StaticResource EstiloBotones}" />
+                <Button
+                    x:Name="igual"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="igual_Click"
+                    Content="="
+                    Style="{StaticResource EstiloBotones}" />
+            </DockPanel>
+        </Grid>
+    </Grid>
+</Window>

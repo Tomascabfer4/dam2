@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tomas\\source\\repos\\28_11_2024\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{355801A7-650F-4137-8634-402EC6AD37AF}|03_Seleccion_En_ListBox\\03_Seleccion_En_ListBox.csproj|c:\\users\\tomas\\source\\repos\\28_11_2024\\03_seleccion_en_listbox\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{355801A7-650F-4137-8634-402EC6AD37AF}|03_Seleccion_En_ListBox\\03_Seleccion_En_ListBox.csproj|solutionrelative:03_seleccion_en_listbox\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{355801A7-650F-4137-8634-402EC6AD37AF}|03_Seleccion_En_ListBox\\03_Seleccion_En_ListBox.csproj|c:\\users\\tomas\\source\\repos\\28_11_2024\\03_seleccion_en_listbox\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{355801A7-650F-4137-8634-402EC6AD37AF}|03_Seleccion_En_ListBox\\03_Seleccion_En_ListBox.csproj|solutionrelative:03_seleccion_en_listbox\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 444,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\28_11_2024\\03_Seleccion_En_ListBox\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "03_Seleccion_En_ListBox\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\28_11_2024\\03_Seleccion_En_ListBox\\MainWindow.xaml",
+              "RelativeToolTip": "03_Seleccion_En_ListBox\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-28T16:03:21.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\28_11_2024\\03_Seleccion_En_ListBox\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "03_Seleccion_En_ListBox\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\28_11_2024\\03_Seleccion_En_ListBox\\MainWindow.xaml.cs",
+              "RelativeToolTip": "03_Seleccion_En_ListBox\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T16:03:21.761Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+#####Crear keystore con clave publica/privada para servidor######
+keytool -genkey -alias certServidor -keyalg RSA -keystore C:\Users\TOMY\Desktop\certificados\servidor\keystoreServidor -storepass inca.2025
+
+Enter the distinguished name. Provide a single dot (.) to leave a sub-component empty or press ENTER to use the default value in braces.
+What is your first and last name?
+  [Unknown]:  Tomas Cabello
+What is the name of your organizational unit?
+  [Unknown]:  Programador
+What is the name of your organization?
+  [Unknown]:  IES Inca Garcilaso
+What is the name of your City or Locality?
+  [Unknown]:  Montilla
+What is the name of your State or Province?
+  [Unknown]:  Cordoba
+What is the two-letter country code for this unit?
+  [Unknown]:  ES
+Is CN=Tomas Cabello, OU=Programador, O=IES Inca Garcilaso, L=Montilla, ST=Cordoba, C=ES correct?
+  [no]:  yes
+
+Generating 3.072 bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 90 days
+        for: CN=Tomas Cabello, OU=Programador, O=IES Inca Garcilaso, L=Montilla, ST=Cordoba, C=ES
+
+######Crear certificado a partir del keystore que creamos antes########
+keytool -exportcert -alias certServidor -keystore C:\Users\TOMY\Desktop\certificados\servidor\keystoreServidor -storepass inca.2025 -file C:\Users\TOMY\Desktop\certificados\servidor\Servidor.cer
+
+Certificate stored in file <C:\Users\TOMY\Desktop\certificados\servidor\Servidor.cer>
+
+######Crear keystore para cliente con clave publica del servidor y con confianza del certificado del servidor######
+keytool -importcert -trustcacerts -alias certConfCliente -file C:\Users\TOMY\Desktop\certificados\servidor\Servidor.cer -keystore C:\Users\TOMY\Desktop\certificados\cliente\keystoreClienteCertConf -storepass inca.2025
+
+Owner: CN=Tomas Cabello, OU=Programador, O=IES Inca Garcilaso, L=Montilla, ST=Cordoba, C=ES
+Issuer: CN=Tomas Cabello, OU=Programador, O=IES Inca Garcilaso, L=Montilla, ST=Cordoba, C=ES
+Serial number: 35336a4017643378
+Valid from: Wed Mar 05 17:46:35 CET 2025 until: Tue Jun 03 18:46:35 CEST 2025
+Certificate fingerprints:
+         SHA1: A8:2D:B4:FB:1D:87:AB:F8:11:C3:BA:A1:A6:EE:C4:44:61:BE:E0:3C
+         SHA256: 25:69:DA:03:0F:DA:89:D0:D0:EA:07:79:F5:D2:5B:0F:C6:38:9E:A7:F7:A6:15:99:09:7C:2F:68:B8:5D:FF:6D
+Signature algorithm name: SHA384withRSA
+Subject Public Key Algorithm: 3072-bit RSA key
+Version: 3
+
+Extensions:
+
+#1: ObjectId: 2.5.29.14 Criticality=false
+SubjectKeyIdentifier [
+KeyIdentifier [
+0000: 9E FD ED DA CC 11 A1 1A   B1 BE FF A3 DE 16 4F 6B  ..............Ok
+0010: 69 AC 9F 46                                        i..F
+]
+]
+
+Trust this certificate? [no]:  yes

@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tomas\\source\\repos\\19_09_2024\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C512AC7C-212E-4B85-BA42-B010AC54CB14}|01.HelloWPFSampleDynamic\\01.HelloWPFSampleDynamic.csproj|c:\\users\\tomas\\source\\repos\\19_09_2024\\01.hellowpfsampledynamic\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C512AC7C-212E-4B85-BA42-B010AC54CB14}|01.HelloWPFSampleDynamic\\01.HelloWPFSampleDynamic.csproj|solutionrelative:01.hellowpfsampledynamic\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C512AC7C-212E-4B85-BA42-B010AC54CB14}|01.HelloWPFSampleDynamic\\01.HelloWPFSampleDynamic.csproj|c:\\users\\tomas\\source\\repos\\19_09_2024\\01.hellowpfsampledynamic\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C512AC7C-212E-4B85-BA42-B010AC54CB14}|01.HelloWPFSampleDynamic\\01.HelloWPFSampleDynamic.csproj|solutionrelative:01.hellowpfsampledynamic\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D929D0-ECC0-428B-BECC-C6B25A6EB1A0}|01.HelloWPFSample\\01.HelloWPFSample.csproj|c:\\users\\tomas\\source\\repos\\19_09_2024\\01.hellowpfsample\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D2D929D0-ECC0-428B-BECC-C6B25A6EB1A0}|01.HelloWPFSample\\01.HelloWPFSample.csproj|solutionrelative:01.hellowpfsample\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D929D0-ECC0-428B-BECC-C6B25A6EB1A0}|01.HelloWPFSample\\01.HelloWPFSample.csproj|c:\\users\\tomas\\source\\repos\\19_09_2024\\01.hellowpfsample\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D929D0-ECC0-428B-BECC-C6B25A6EB1A0}|01.HelloWPFSample\\01.HelloWPFSample.csproj|solutionrelative:01.hellowpfsample\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\19_09_2024\\01.HelloWPFSampleDynamic\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "01.HelloWPFSampleDynamic\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\19_09_2024\\01.HelloWPFSampleDynamic\\MainWindow.xaml",
+              "RelativeToolTip": "01.HelloWPFSampleDynamic\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-09-19T15:36:30.349Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\19_09_2024\\01.HelloWPFSampleDynamic\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "01.HelloWPFSampleDynamic\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\19_09_2024\\01.HelloWPFSampleDynamic\\MainWindow.xaml.cs",
+              "RelativeToolTip": "01.HelloWPFSampleDynamic\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-19T15:36:33.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\19_09_2024\\01.HelloWPFSample\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "01.HelloWPFSample\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\19_09_2024\\01.HelloWPFSample\\MainWindow.xaml.cs",
+              "RelativeToolTip": "01.HelloWPFSample\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-19T15:49:36.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\19_09_2024\\01.HelloWPFSample\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "01.HelloWPFSample\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\19_09_2024\\01.HelloWPFSample\\MainWindow.xaml",
+              "RelativeToolTip": "01.HelloWPFSample\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-09-19T15:49:35.699Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

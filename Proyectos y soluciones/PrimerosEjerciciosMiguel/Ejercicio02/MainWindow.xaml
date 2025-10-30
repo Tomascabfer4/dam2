@@ -1,0 +1,73 @@
+﻿<Window
+    x:Class="Ejercicio02.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:Ejercicio02"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <Grid>
+        <Label
+            x:Name="fondo"
+            Background="OrangeRed"
+            BorderBrush="Fuchsia"
+            BorderThickness="10" />
+        <TextBlock
+            x:Name="CuadroInfo"
+            Width="472"
+            Height="29"
+            Margin="0,35,0,0"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Top"
+            FontFamily="Cascadia Code"
+            FontSize="24"
+            Text="MANEJO DE ARCHIVOS"
+            TextAlignment="Center"
+            TextWrapping="Wrap" />
+        <Button
+            x:Name="crearArchivo"
+            Margin="294,105,294,270"
+            Click="crearArchivo_Click"
+            Content="CREAR ARCHIVO DE TEXTO"
+            FontFamily="Cascadia Code"
+            FontSize="16" />
+        <Button
+            x:Name="abrirArchivo"
+            Margin="294,169,294,206"
+            Click="abrirArchivo_Click"
+            Content="ABRIR ARCHIVO"
+            FontFamily="Cascadia Code"
+            FontSize="16" />
+        <Button
+            x:Name="contenidoArchivo"
+            Margin="294,233,294,142"
+            Click="verContenido_Click"
+            Content="VER CONTENIDO&#xD;&#xA; DEL ARCHIVO NUEVO"
+            FontFamily="Cascadia Code"
+            FontSize="16" />
+        <Button
+            x:Name="insertarLinea"
+            Margin="294,297,294,78"
+            Click="insertarLinea_Click"
+            Content="INSERTAR LINEA"
+            FontFamily="Cascadia Code"
+            FontSize="16" />
+        <Button
+            x:Name="eliminarLinea"
+            Margin="294,361,294,14"
+            Click="eliminarLinea_Click"
+            Content="ELIMINAR LINEA&#xD;&#xA;"
+            FontFamily="Cascadia Code"
+            FontSize="16" />
+        <Button
+            x:Name="selectarRuta"
+            Margin="10,10,578,365"
+            Click="selectarRuta_Click"
+            Content="SELECCIONAR RUTA"
+            FontFamily="Cascadia Code"
+            FontSize="16" />
+    </Grid>
+</Window>

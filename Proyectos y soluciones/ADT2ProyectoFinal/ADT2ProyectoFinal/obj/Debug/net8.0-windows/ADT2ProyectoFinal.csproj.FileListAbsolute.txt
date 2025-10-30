@@ -1,0 +1,28 @@
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\ADT2ProyectoFinal_MarkupCompile.cache
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\ADT2ProyectoFinal_MarkupCompile.lref
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\bin\Debug\net8.0-windows\ADT2ProyectoFinal.exe
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\bin\Debug\net8.0-windows\ADT2ProyectoFinal.deps.json
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\bin\Debug\net8.0-windows\ADT2ProyectoFinal.runtimeconfig.json
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\bin\Debug\net8.0-windows\ADT2ProyectoFinal.dll
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\bin\Debug\net8.0-windows\ADT2ProyectoFinal.pdb
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\ADT2ProyectoFinal.g.resources
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\ADT2ProyectoFinal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\ADT2ProyectoFinal.AssemblyInfoInputs.cache
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\ADT2ProyectoFinal.AssemblyInfo.cs
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\ADT2ProyectoFinal.csproj.CoreCompileInputs.cache
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\ADT2ProyectoFinal.dll
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\refint\ADT2ProyectoFinal.dll
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\ADT2ProyectoFinal.pdb
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\ADT2ProyectoFinal.genruntimeconfig.cache
+C:\Users\tomas\source\repos\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\ref\ADT2ProyectoFinal.dll
+G:\Mi unidad\DAM2\Proyectos y soluciones\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\AgregarAlumno.g.cs
+G:\Mi unidad\DAM2\Proyectos y soluciones\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\MainWindow.g.cs
+G:\Mi unidad\DAM2\Proyectos y soluciones\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\App.g.cs
+G:\Mi unidad\DAM2\Proyectos y soluciones\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\ADT2ProyectoFinal_MarkupCompile.cache
+G:\Mi unidad\DAM2\Proyectos y soluciones\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\ADT2ProyectoFinal_MarkupCompile.lref
+G:\Mi unidad\DAM2\Proyectos y soluciones\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\ADT2ProyectoFinal.dll
+G:\Mi unidad\DAM2\Proyectos y soluciones\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\refint\ADT2ProyectoFinal.dll
+G:\Mi unidad\DAM2\Proyectos y soluciones\ADT2ProyectoFinal\ADT2ProyectoFinal\obj\Debug\net8.0-windows\ADT2ProyectoFinal.pdb

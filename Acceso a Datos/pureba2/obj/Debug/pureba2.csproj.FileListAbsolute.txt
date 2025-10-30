@@ -1,0 +1,34 @@
+G:\Mi unidad\cursos académicos\inca24-25\acceso a datos\temaIntroductorio\ejemplo1CS\pureba2\bin\Debug\pureba2.exe.config
+G:\Mi unidad\cursos académicos\inca24-25\acceso a datos\temaIntroductorio\ejemplo1CS\pureba2\bin\Debug\pureba2.exe
+G:\Mi unidad\cursos académicos\inca24-25\acceso a datos\temaIntroductorio\ejemplo1CS\pureba2\bin\Debug\pureba2.pdb
+G:\Mi unidad\cursos académicos\inca24-25\acceso a datos\temaIntroductorio\ejemplo1CS\pureba2\obj\Debug\pureba2.csproj.AssemblyReference.cache
+G:\Mi unidad\cursos académicos\inca24-25\acceso a datos\temaIntroductorio\ejemplo1CS\pureba2\obj\Debug\MainWindow.g.cs
+G:\Mi unidad\cursos académicos\inca24-25\acceso a datos\temaIntroductorio\ejemplo1CS\pureba2\obj\Debug\App.g.cs
+G:\Mi unidad\cursos académicos\inca24-25\acceso a datos\temaIntroductorio\ejemplo1CS\pureba2\obj\Debug\pureba2_MarkupCompile.cache
+G:\Mi unidad\cursos académicos\inca24-25\acceso a datos\temaIntroductorio\ejemplo1CS\pureba2\obj\Debug\pureba2_MarkupCompile.lref
+G:\Mi unidad\cursos académicos\inca24-25\acceso a datos\temaIntroductorio\ejemplo1CS\pureba2\obj\Debug\MainWindow.baml
+G:\Mi unidad\cursos académicos\inca24-25\acceso a datos\temaIntroductorio\ejemplo1CS\pureba2\obj\Debug\pureba2.g.resources
+G:\Mi unidad\cursos académicos\inca24-25\acceso a datos\temaIntroductorio\ejemplo1CS\pureba2\obj\Debug\pureba2.Properties.Resources.resources
+G:\Mi unidad\cursos académicos\inca24-25\acceso a datos\temaIntroductorio\ejemplo1CS\pureba2\obj\Debug\pureba2.csproj.GenerateResource.cache
+G:\Mi unidad\cursos académicos\inca24-25\acceso a datos\temaIntroductorio\ejemplo1CS\pureba2\obj\Debug\pureba2.csproj.CoreCompileInputs.cache
+G:\Mi unidad\cursos académicos\inca24-25\acceso a datos\temaIntroductorio\ejemplo1CS\pureba2\obj\Debug\pureba2.exe
+G:\Mi unidad\cursos académicos\inca24-25\acceso a datos\temaIntroductorio\ejemplo1CS\pureba2\obj\Debug\pureba2.pdb
+G:\Mi unidad\cursos académicos\inca24-25\acceso a datos\temaIntroductorio\ejemplo1CS\pureba2\obj\Debug\Ventana2.g.cs
+G:\Mi unidad\cursos académicos\inca24-25\acceso a datos\temaIntroductorio\ejemplo1CS\pureba2\obj\Debug\Ventana2.baml
+C:\Users\tomas\Desktop\pureba2\bin\Debug\pureba2.exe.config
+C:\Users\tomas\Desktop\pureba2\bin\Debug\pureba2.exe
+C:\Users\tomas\Desktop\pureba2\bin\Debug\pureba2.pdb
+C:\Users\tomas\Desktop\pureba2\obj\Debug\pureba2.csproj.AssemblyReference.cache
+C:\Users\tomas\Desktop\pureba2\obj\Debug\MainWindow.g.cs
+C:\Users\tomas\Desktop\pureba2\obj\Debug\Ventana2.g.cs
+C:\Users\tomas\Desktop\pureba2\obj\Debug\App.g.cs
+C:\Users\tomas\Desktop\pureba2\obj\Debug\pureba2_MarkupCompile.cache
+C:\Users\tomas\Desktop\pureba2\obj\Debug\pureba2_MarkupCompile.lref
+C:\Users\tomas\Desktop\pureba2\obj\Debug\MainWindow.baml
+C:\Users\tomas\Desktop\pureba2\obj\Debug\Ventana2.baml
+C:\Users\tomas\Desktop\pureba2\obj\Debug\pureba2.g.resources
+C:\Users\tomas\Desktop\pureba2\obj\Debug\pureba2.Properties.Resources.resources
+C:\Users\tomas\Desktop\pureba2\obj\Debug\pureba2.csproj.GenerateResource.cache
+C:\Users\tomas\Desktop\pureba2\obj\Debug\pureba2.csproj.CoreCompileInputs.cache
+C:\Users\tomas\Desktop\pureba2\obj\Debug\pureba2.exe
+C:\Users\tomas\Desktop\pureba2\obj\Debug\pureba2.pdb

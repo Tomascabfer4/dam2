@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tomas\\source\\repos\\30_09_2024\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA141CF-DADA-4B76-A684-A8AA30D33CC5}|ArrayConAnnadirYEliminar\\ArrayConAnnadirYEliminar.csproj|c:\\users\\tomas\\source\\repos\\30_09_2024\\arrayconannadiryeliminar\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA141CF-DADA-4B76-A684-A8AA30D33CC5}|ArrayConAnnadirYEliminar\\ArrayConAnnadirYEliminar.csproj|solutionrelative:arrayconannadiryeliminar\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA141CF-DADA-4B76-A684-A8AA30D33CC5}|ArrayConAnnadirYEliminar\\ArrayConAnnadirYEliminar.csproj|c:\\users\\tomas\\source\\repos\\30_09_2024\\arrayconannadiryeliminar\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EBA141CF-DADA-4B76-A684-A8AA30D33CC5}|ArrayConAnnadirYEliminar\\ArrayConAnnadirYEliminar.csproj|solutionrelative:arrayconannadiryeliminar\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\30_09_2024\\ArrayConAnnadirYEliminar\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ArrayConAnnadirYEliminar\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\30_09_2024\\ArrayConAnnadirYEliminar\\MainWindow.xaml",
+              "RelativeToolTip": "ArrayConAnnadirYEliminar\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-09-30T18:44:36.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\30_09_2024\\ArrayConAnnadirYEliminar\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ArrayConAnnadirYEliminar\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\30_09_2024\\ArrayConAnnadirYEliminar\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ArrayConAnnadirYEliminar\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwBwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-30T18:44:34.536Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

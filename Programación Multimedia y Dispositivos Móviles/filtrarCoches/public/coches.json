@@ -1,0 +1,18 @@
+{
+    "coches":[
+        {"matricula": "1234 BCD", "marca": "BMW", "modelo": "320d", "km": 230000, "combustible": "Diesel", "precio": 4500, "año": 2001},
+        {"matricula": "9012 HIJ", "marca": "Mercedes", "modelo": "C220", "km": 175000, "combustible": "Diesel", "precio": 9500, "año": 2012},
+        {"matricula": "3456 KLM", "marca": "Volkswagen", "modelo": "Passat", "km": 200000, "combustible": "Gasolina", "precio": 7000, "año": 2009},
+        {"matricula": "7890 NOP", "marca": "Toyota", "modelo": "Corolla", "km": 220000, "combustible": "Gasolina", "precio": 6500, "año": 2008},
+        {"matricula": "2345 QRS", "marca": "Honda", "modelo": "Civic", "km": 190000, "combustible": "Gasolina", "precio": 7500, "año": 2011},
+        {"matricula": "6789 TUV", "marca": "Ford", "modelo": "Focus", "km": 250000, "combustible": "Diesel", "precio": 5000, "año": 2007}, 
+        {"matricula": "1234 WXY", "marca": "Renault", "modelo": "Megane", "km": 130000, "combustible": "Gasolina", "precio": 6000, "año": 2013}, 
+        {"matricula": "5678 ZAB", "marca": "Peugeot", "modelo": "308", "km": 140000, "combustible": "Diesel", "precio": 6700, "año": 2014}, 
+        {"matricula": "9012 CDE", "marca": "Hyundai", "modelo": "i30", "km": 160000, "combustible": "Gasolina", "precio": 6200, "año": 2015}, 
+        {"matricula": "3456 FGH", "marca": "Kia", "modelo": "Ceed", "km": 210000, "combustible": "Diesel", "precio": 5600, "año": 2006}, 
+        {"matricula": "7890 IJK", "marca": "Mazda", "modelo": "3", "km": 180000, "combustible": "Gasolina", "precio": 7100, "año": 2010}, 
+        {"matricula": "2345 LMN", "marca": "Nissan", "modelo": "Qashqai", "km": 155000, "combustible": "Diesel", "precio": 8000, "año": 2012}, 
+        {"matricula": "6789 OPQ", "marca": "Skoda", "modelo": "Octavia", "km": 230000, "combustible": "Gasolina", "precio": 6800, "año": 2008}, 
+        {"matricula": "1234 RST", "marca": "Seat", "modelo": "Leon", "km": 170000, "combustible": "Gasolina", "precio": 6900, "año": 2013}
+    ]
+}

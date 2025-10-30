@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tomas\\source\\repos\\25_20_2024\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDC5E44-E36D-47DD-BF37-AA8DED5C7467}|02_ResourceDictionary\\02_ResourceDictionary.csproj|c:\\users\\tomas\\source\\repos\\25_20_2024\\02_resourcedictionary\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FBDC5E44-E36D-47DD-BF37-AA8DED5C7467}|02_ResourceDictionary\\02_ResourceDictionary.csproj|solutionrelative:02_resourcedictionary\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDC5E44-E36D-47DD-BF37-AA8DED5C7467}|02_ResourceDictionary\\02_ResourceDictionary.csproj|c:\\users\\tomas\\source\\repos\\25_20_2024\\02_resourcedictionary\\styles\\diccionariotipodeletras.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FBDC5E44-E36D-47DD-BF37-AA8DED5C7467}|02_ResourceDictionary\\02_ResourceDictionary.csproj|solutionrelative:02_resourcedictionary\\styles\\diccionariotipodeletras.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDC5E44-E36D-47DD-BF37-AA8DED5C7467}|02_ResourceDictionary\\02_ResourceDictionary.csproj|c:\\users\\tomas\\source\\repos\\25_20_2024\\02_resourcedictionary\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FBDC5E44-E36D-47DD-BF37-AA8DED5C7467}|02_ResourceDictionary\\02_ResourceDictionary.csproj|solutionrelative:02_resourcedictionary\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDC5E44-E36D-47DD-BF37-AA8DED5C7467}|02_ResourceDictionary\\02_ResourceDictionary.csproj|c:\\users\\tomas\\source\\repos\\25_20_2024\\02_resourcedictionary\\styles\\resourcedictionarycolors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FBDC5E44-E36D-47DD-BF37-AA8DED5C7467}|02_ResourceDictionary\\02_ResourceDictionary.csproj|solutionrelative:02_resourcedictionary\\styles\\resourcedictionarycolors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBDC5E44-E36D-47DD-BF37-AA8DED5C7467}|02_ResourceDictionary\\02_ResourceDictionary.csproj|c:\\users\\tomas\\source\\repos\\25_20_2024\\02_resourcedictionary\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBDC5E44-E36D-47DD-BF37-AA8DED5C7467}|02_ResourceDictionary\\02_ResourceDictionary.csproj|solutionrelative:02_resourcedictionary\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\25_20_2024\\02_ResourceDictionary\\App.xaml",
+              "RelativeDocumentMoniker": "02_ResourceDictionary\\App.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\25_20_2024\\02_ResourceDictionary\\App.xaml",
+              "RelativeToolTip": "02_ResourceDictionary\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-28T19:46:27.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ResourceDictionaryColors.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\25_20_2024\\02_ResourceDictionary\\Styles\\ResourceDictionaryColors.xaml",
+              "RelativeDocumentMoniker": "02_ResourceDictionary\\Styles\\ResourceDictionaryColors.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\25_20_2024\\02_ResourceDictionary\\Styles\\ResourceDictionaryColors.xaml",
+              "RelativeToolTip": "02_ResourceDictionary\\Styles\\ResourceDictionaryColors.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-28T17:36:29.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\25_20_2024\\02_ResourceDictionary\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "02_ResourceDictionary\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\25_20_2024\\02_ResourceDictionary\\MainWindow.xaml.cs",
+              "RelativeToolTip": "02_ResourceDictionary\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-28T17:36:04.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\25_20_2024\\02_ResourceDictionary\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "02_ResourceDictionary\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\25_20_2024\\02_ResourceDictionary\\MainWindow.xaml",
+              "RelativeToolTip": "02_ResourceDictionary\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-28T17:36:02.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DiccionarioTipoDeLetras.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\25_20_2024\\02_ResourceDictionary\\Styles\\DiccionarioTipoDeLetras.xaml",
+              "RelativeDocumentMoniker": "02_ResourceDictionary\\Styles\\DiccionarioTipoDeLetras.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\25_20_2024\\02_ResourceDictionary\\Styles\\DiccionarioTipoDeLetras.xaml",
+              "RelativeToolTip": "02_ResourceDictionary\\Styles\\DiccionarioTipoDeLetras.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-28T17:35:24.92Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<h2>Lista de usuarios</h2>
+<div *ngIf="usuarios.length > 0; else sinDatos">
+    <ul> 
+        <li *ngFor="let usuario of usuarios"> 
+            <strong>{{usuario.nombre}} {{usuario.apellidos}}</strong>
+        </li> 
+    </ul>
+</div>
+<ng-template #sinDatos>
+    <p>No hay datos disponibles</p>
+</ng-template>

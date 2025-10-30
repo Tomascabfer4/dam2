@@ -1,0 +1,53 @@
+<h2>Modulo profesionales de DAM</h2>
+
+<button (click)="botonprimero()">Modulos primero</button>
+<button (click)="botonsegundo()">Modulos segundo</button>
+
+<!--Uso de las directivas ngif y ngfor de angular-->
+<ul *ngIf="curso == 'primero'; else segundo">
+    <li *ngFor="let modulo of modulosPrimero">{{modulo}}</li>
+</ul>
+<ng-template #segundo>
+    <ul>
+        <li *ngFor="let modulo of modulosSegundo">{{modulo}}</li>
+    </ul>
+</ng-template>    
+{{asignatura.docente}}
+<img src={{asignatura.url}}/>
+ <br>   
+<!--mostrar = !mostrar, lo que hacemos es modificar el contenido de la variable mostrar a true o a false-->
+<button (click)="mostrar=!mostrar;">Visibilidad</button>
+
+<div [hidden]="mostrar">
+    <h2>Esto es una prueba de la propiedad hidden.</h2>
+</div>
+
+<!--Uso de la directive que accede a los datos de forma bidireccional ngmodel. 
+Necesidad de importar en el componente el modulo FormsModule-->
+<div>
+    <label>Nombre del centro de formacion</label>
+    <input [(ngModel)]="centro" size="30"/>
+</div>
+<h1>{{centro}}</h1>
+
+<h2>Módulo profesionales desde archivo declarados en constante</h2>
+<ul>
+    <li *ngFor = "let dato of listamodulos" [ngSwitch]="dato.docente">{{dato.nombre}}
+        <ul>
+            <li>Horas: {{dato.horas}}</li>
+            <li>Docente: {{dato.docente}}</li>
+            <li>Curso: {{dato.curso}}</li>
+            <li><img src={{dato.url}} width="5%"/></li>
+            <li *ngSwitchCase="'JL Molina'">jlmolinahidalgo&#64;iesincagarcilaso.com</li>
+            <li *ngSwitchCase="'Carmen Baena'">carmenbaena&#64;iesincagarcilaso.com</li>
+            <li *ngSwitchDefault>Contacta por moodle</li>
+        </ul>
+    </li>
+</ul>
+
+<!--Modificacion de estilos mediante la aplicación de una clase-->
+
+<input type="checkbox" name="ponfondo" [(ngModel)]="ponfondo"/>Fondo
+
+
+<h1 [class.fondo]="ponfondo">El fondo cambia según el valor del checkbox</h1>

@@ -1,0 +1,32 @@
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\bin\Debug\net8.0-windows\ADT3Practica2.exe
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\bin\Debug\net8.0-windows\ADT3Practica2.deps.json
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\bin\Debug\net8.0-windows\ADT3Practica2.runtimeconfig.json
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\bin\Debug\net8.0-windows\ADT3Practica2.dll
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\bin\Debug\net8.0-windows\ADT3Practica2.pdb
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\bin\Debug\net8.0-windows\LiteDB.dll
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\ADT3Practica2.csproj.AssemblyReference.cache
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\ADT3Practica2_MarkupCompile.cache
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\ADT3Practica2_MarkupCompile.lref
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\ADT3Practica2.g.resources
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\ADT3Practica2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\ADT3Practica2.AssemblyInfoInputs.cache
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\ADT3Practica2.AssemblyInfo.cs
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\ADT3Practica2.csproj.CoreCompileInputs.cache
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\ADT3Prac.E7A88323.Up2Date
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\ADT3Practica2.dll
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\refint\ADT3Practica2.dll
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\ADT3Practica2.pdb
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\ADT3Practica2.genruntimeconfig.cache
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\ref\ADT3Practica2.dll
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\Style\Interfaz.baml
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\CrearCliente.g.cs
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\GenerarFactura.g.cs
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\App.baml
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\CrearCliente.baml
+C:\Users\tomas\source\repos\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\GenerarFactura.baml
+G:\Mi unidad\DAM2\Proyectos y soluciones\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\ADT3Practica2.dll
+G:\Mi unidad\DAM2\Proyectos y soluciones\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\refint\ADT3Practica2.dll
+G:\Mi unidad\DAM2\Proyectos y soluciones\ADT3Practica2\ADT3Practica2\obj\Debug\net8.0-windows\ADT3Practica2.pdb

@@ -1,0 +1,47 @@
+ng serve --open<--- Abrir servidor
+
+ng generate 
+
+ng generate service "nombre"<-- Generar servicio
+
+Para añadir métodos como push,get,etc.
+Para utilizar el servicio creamos un constructor en el componente
+para heredar todos los métodos del servicio:
+
+constructor(public servicioFincas: FincasService){
+	this.fincas = this.servicioFincas.getFinca();
+
+
+getProducto(){
+return this.productos;
+
+Para crear la interfaz crear un archivo con Producto.ts
+INTERFAZ Producto
+export interface Producto{
+	nombreProducto: string;
+	precio: number;
+}
+
+
+Output: desde el padre estamos esperando un envio desde el hijo.
+
+
+
+
+<!-- Llamamos al valor de la variable hero con la interpolación,
+.name para indicar atributo de hero, añadimos uppercase para mostrarlo
+en mayusculas -->
+<h2>Detalles {{hero.nombre | uppercase}}</h2>
+<div><span>id: </span>{{hero.id}}</div>
+<!-- Como antes interpolamos con hero.name -->
+<div><span>Nombre: </span>{{hero.nombre}}</div>
+<div>
+    <!-- Creamos una etiqueta para indicar el nombre del heroe -->
+    <label>Nombre del heroe: </label>
+    <!-- Ngmodel para hacer un enlace bidireccional entre el html y el ts,
+     es decir lo que se modifique en hero.nombre se modificara en todas
+     las ubicaciones donde se encuentre hero.nombre, placeholder para indicar
+     que es lo que se debe introducir si no hay ningun elemento escrito.
+     input se utiliza para crear un cuadro de texto. -->
+    <input id="Nombre" [(ngModel)]="hero.nombre" placeholder="Nombre">
+</div>

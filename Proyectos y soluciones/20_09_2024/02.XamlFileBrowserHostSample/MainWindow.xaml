@@ -1,0 +1,23 @@
+﻿<Window x:Class="_02.XamlFileBrowserHostSample.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:_02.XamlFileBrowserHostSample"
+        mc:Ignorable="d"
+        xmlns:UC="clr-namespace:_01.XAMLFileBrowser;assembly=01.XAMLFileBrowser"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid x:Name="OuterGrid">
+        <UC:UserControl1 Name="FileBrowserUserControl" 
+                FileNameChanged="FileBrowserUserControl_FileNameChanged" 
+                Margin="294,67,106,275" 
+                Width="400"/>
+        <Label Name="label1" 
+            Content="Label" 
+            Height="33" 
+            HorizontalAlignment="Left" 
+            Margin="24,67,0,0" 
+            VerticalAlignment="Top" 
+            Width="248" />
+    </Grid>
+</Window>

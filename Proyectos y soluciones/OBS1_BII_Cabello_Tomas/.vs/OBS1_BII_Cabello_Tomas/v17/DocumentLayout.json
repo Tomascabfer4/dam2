@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tomas\\source\\repos\\OBS1_BII_Cabello_Tomas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF27992-6B11-4D20-992A-0260DDF205E3}|OBS1_BII_Cabello_Tomas\\OBS1_BII_Cabello_Tomas.csproj|c:\\users\\tomas\\source\\repos\\obs1_bii_cabello_tomas\\obs1_bii_cabello_tomas\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDF27992-6B11-4D20-992A-0260DDF205E3}|OBS1_BII_Cabello_Tomas\\OBS1_BII_Cabello_Tomas.csproj|solutionrelative:obs1_bii_cabello_tomas\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF27992-6B11-4D20-992A-0260DDF205E3}|OBS1_BII_Cabello_Tomas\\OBS1_BII_Cabello_Tomas.csproj|c:\\users\\tomas\\source\\repos\\obs1_bii_cabello_tomas\\obs1_bii_cabello_tomas\\estilos\\estilos.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDF27992-6B11-4D20-992A-0260DDF205E3}|OBS1_BII_Cabello_Tomas\\OBS1_BII_Cabello_Tomas.csproj|solutionrelative:obs1_bii_cabello_tomas\\estilos\\estilos.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF27992-6B11-4D20-992A-0260DDF205E3}|OBS1_BII_Cabello_Tomas\\OBS1_BII_Cabello_Tomas.csproj|c:\\users\\tomas\\source\\repos\\obs1_bii_cabello_tomas\\obs1_bii_cabello_tomas\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDF27992-6B11-4D20-992A-0260DDF205E3}|OBS1_BII_Cabello_Tomas\\OBS1_BII_Cabello_Tomas.csproj|solutionrelative:obs1_bii_cabello_tomas\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\OBS1_BII_Cabello_Tomas\\OBS1_BII_Cabello_Tomas\\App.xaml",
+              "RelativeDocumentMoniker": "OBS1_BII_Cabello_Tomas\\App.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\OBS1_BII_Cabello_Tomas\\OBS1_BII_Cabello_Tomas\\App.xaml",
+              "RelativeToolTip": "OBS1_BII_Cabello_Tomas\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-25T19:34:57.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Estilos.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\OBS1_BII_Cabello_Tomas\\OBS1_BII_Cabello_Tomas\\Estilos\\Estilos.xaml",
+              "RelativeDocumentMoniker": "OBS1_BII_Cabello_Tomas\\Estilos\\Estilos.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\OBS1_BII_Cabello_Tomas\\OBS1_BII_Cabello_Tomas\\Estilos\\Estilos.xaml",
+              "RelativeToolTip": "OBS1_BII_Cabello_Tomas\\Estilos\\Estilos.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-25T18:43:57.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\OBS1_BII_Cabello_Tomas\\OBS1_BII_Cabello_Tomas\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "OBS1_BII_Cabello_Tomas\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\OBS1_BII_Cabello_Tomas\\OBS1_BII_Cabello_Tomas\\MainWindow.xaml",
+              "RelativeToolTip": "OBS1_BII_Cabello_Tomas\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-25T18:43:43.406Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

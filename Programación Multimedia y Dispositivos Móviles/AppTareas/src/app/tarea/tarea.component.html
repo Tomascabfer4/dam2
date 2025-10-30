@@ -1,0 +1,31 @@
+<div class="card mb-2">
+    <div class="card-header d-flex justify-content-between align-items-center" 
+         [ngStyle]="{'background-color': tarearec.prioridad ? 'green' : 'inherit'}">
+        {{tarearec.titulo}}
+        <div>
+            <button class="btn btn-primary" (click)="tarearec.hide = !tarearec.hide">
+                {{tarearec.hide ? 'Mostrar' : 'Ocultar'}}
+            </button>
+            <button class="btn btn-danger" (click)="deleteTarea(tarearec)">
+                Eliminar
+            </button>
+        </div>
+    </div>
+    <div class="card-body" [hidden]="tarearec.hide">
+        <div *ngIf="!tarearec.modificar">
+            {{tarearec.descripcion}}
+            <br>
+            <button class="btn btn-primary" (click)="editarTarea(tarearec)">
+                Modificar
+            </button>
+        </div>
+        <div *ngIf="tarearec.modificar">
+            <textarea [(ngModel)]="tarearec.descripcion" rows="3" class="form-control"></textarea>
+            <br>
+            <button class="btn btn-success" (click)="guardarDescripcion(tarearec, tarearec.descripcion)">
+                Guardar
+            </button>
+            
+        </div>
+    </div>
+</div>

@@ -1,0 +1,45 @@
+﻿<Window
+    x:Class="_02_Button.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:_02_Button"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <Canvas x:Name="LayoutRoot">
+
+        <Button
+            x:Name="DrawCircleButton"
+            Canvas.Left="10"
+            Canvas.Top="10"
+            Width="120"
+            Height="40"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Content="Draw Circle">
+            <Button.BorderBrush>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Offset="0" Color="Blue" />
+                    <GradientStop Offset="1.0" Color="Red" />
+                </LinearGradientBrush>
+            </Button.BorderBrush>
+            <Button.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Offset="0.1" Color="Blue" />
+                    <GradientStop Offset="0.25" Color="Orange" />
+                    <GradientStop Offset="0.75" Color="Green" />
+                    <GradientStop Offset="1.0" Color="Red" />
+                </LinearGradientBrush>
+            </Button.Background>
+            <Button.Foreground>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Offset="0.25" Color="Orange" />
+                    <GradientStop Offset="1.0" Color="Green" />
+                </LinearGradientBrush>
+            </Button.Foreground>
+        </Button>
+    </Canvas>
+</Window>

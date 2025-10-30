@@ -1,0 +1,54 @@
+﻿<Window
+    x:Class="_01_DataBindingDataset.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:_01_DataBindingDataset"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <Window.Resources>
+        <DataTemplate x:Key="MotoDataTemplate">
+            <StackPanel Margin="5" Orientation="Vertical">
+                <TextBlock>
+                    <Run
+                        FontWeight="Bold"
+                        Foreground="DarkBlue"
+                        Text="Matrícula: " />
+                    <Run Text="{Binding Matrícula}" />
+                </TextBlock>
+                <TextBlock>
+                    <Run
+                        FontWeight="Bold"
+                        Foreground="DarkBlue"
+                        Text="Marca: " />
+                    <Run Text="{Binding Marca}" />
+                </TextBlock>
+                <TextBlock>
+                    <Run
+                        FontWeight="Bold"
+                        Foreground="DarkBlue"
+                        Text="Modelo: " />
+                    <Run Text="{Binding Modelo}" />
+                </TextBlock>
+                <TextBlock>
+                    <Run
+                        FontWeight="Bold"
+                        Foreground="DarkBlue"
+                        Text="Cilindrada: " />
+                    <Run Text="{Binding Cilindrada}" />
+                </TextBlock>
+            </StackPanel>
+        </DataTemplate>
+    </Window.Resources>
+    <Grid Margin="10">
+        <ListBox
+            Margin="10"
+            HorizontalAlignment="Stretch"
+            VerticalAlignment="Stretch"
+            ItemTemplate="{StaticResource MotoDataTemplate}"
+            ItemsSource="{Binding Tables[Motos].DefaultView}" />
+    </Grid>
+</Window>

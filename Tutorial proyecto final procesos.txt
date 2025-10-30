@@ -1,0 +1,1 @@
+El servidor le manda al cliente su clave publica para encriptar.

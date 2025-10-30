@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OBS1_BI. EVENTOS, ESTILOS Y TRIGGERS", "OBS1_BI. EVENTOS, ESTILOS Y TRIGGERS\OBS1_BI. EVENTOS, ESTILOS Y TRIGGERS.csproj", "{8636E356-C99F-4010-A63E-40FB85B161B3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8636E356-C99F-4010-A63E-40FB85B161B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8636E356-C99F-4010-A63E-40FB85B161B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8636E356-C99F-4010-A63E-40FB85B161B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8636E356-C99F-4010-A63E-40FB85B161B3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4DFD1742-AF6C-4532-A7E7-1932BF32FE07}
+	EndGlobalSection
+EndGlobal

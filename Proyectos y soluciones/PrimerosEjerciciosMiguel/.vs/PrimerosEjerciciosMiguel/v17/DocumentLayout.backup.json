@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tomas\\source\\repos\\PrimerosEjerciciosMiguel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69B042A6-28F3-4637-A110-925122F5E07E}|Ejercicio04\\Ejercicio04.csproj|c:\\users\\tomas\\source\\repos\\primerosejerciciosmiguel\\ejercicio04\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{69B042A6-28F3-4637-A110-925122F5E07E}|Ejercicio04\\Ejercicio04.csproj|solutionrelative:ejercicio04\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69B042A6-28F3-4637-A110-925122F5E07E}|Ejercicio04\\Ejercicio04.csproj|c:\\users\\tomas\\source\\repos\\primerosejerciciosmiguel\\ejercicio04\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69B042A6-28F3-4637-A110-925122F5E07E}|Ejercicio04\\Ejercicio04.csproj|solutionrelative:ejercicio04\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A84FB00-E0B5-4DCD-BE56-CA1B67AB2440}|Ejercicio03\\Ejercicio03.csproj|c:\\users\\tomas\\source\\repos\\primerosejerciciosmiguel\\ejercicio03\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A84FB00-E0B5-4DCD-BE56-CA1B67AB2440}|Ejercicio03\\Ejercicio03.csproj|solutionrelative:ejercicio03\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\PrimerosEjerciciosMiguel\\Ejercicio04\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Ejercicio04\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\PrimerosEjerciciosMiguel\\Ejercicio04\\MainWindow.xaml",
+              "RelativeToolTip": "Ejercicio04\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-06T20:48:09.805Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\PrimerosEjerciciosMiguel\\Ejercicio04\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Ejercicio04\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\PrimerosEjerciciosMiguel\\Ejercicio04\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Ejercicio04\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAUwFMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-06T20:48:11.423Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\PrimerosEjerciciosMiguel\\Ejercicio03\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Ejercicio03\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\PrimerosEjerciciosMiguel\\Ejercicio03\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Ejercicio03\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwCgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-06T21:13:20.609Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

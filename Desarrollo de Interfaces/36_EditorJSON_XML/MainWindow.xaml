@@ -1,0 +1,120 @@
+﻿<Window
+    x:Class="_36_EditorJSON_XML.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:_36_EditorJSON_XML"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="Editor JSON/XML"
+    Width="600"
+    Height="400"
+    Icon="Recursos/logo_blanco.ico"
+    WindowStartupLocation="CenterScreen"
+    mc:Ignorable="d">
+    <Window.CommandBindings>
+        <!--
+            El CanExecute se puede obviar si tenemos programado el Executed, aunque
+            también se puede dejar para que se habilite el MenuItem correspondiente
+            en caso de que no tenga programado el manejador de eventos para el
+            comando concreto
+        -->
+        <!--
+        <CommandBinding
+            CanExecute="Command_CanExecute"
+            Command="New"
+            Executed="NewCommand_Executed" />
+        <CommandBinding
+            CanExecute="Command_CanExecute"
+            Command="Open"
+            Executed="OpenCommand_Executed" />
+        <CommandBinding
+            CanExecute="Command_CanExecute"
+            Command="Save"
+            Executed="SaveCommand_Executed" />
+        <CommandBinding
+            CanExecute="Command_CanExecute"
+            Command="Close"
+            Executed="ExitCommand_Executed" />
+        -->
+        <CommandBinding Command="New" Executed="NewCommand_Executed" />
+        <CommandBinding Command="Open" Executed="OpenCommand_Executed" />
+        <CommandBinding Command="Save" Executed="SaveCommand_Executed" />
+        <CommandBinding Command="Close" Executed="ExitCommand_Executed" />
+    </Window.CommandBindings>
+    <Window.InputBindings>
+        <!--  KeyBindings  -->
+        <KeyBinding
+            Key="J"
+            Command="New"
+            CommandParameter="JSON"
+            Modifiers="Control" />
+        <KeyBinding
+            Key="M"
+            Command="New"
+            CommandParameter="XML"
+            Modifiers="Control" />
+        <KeyBinding
+            Key="B"
+            Command="Open"
+            Modifiers="Control" />
+        <KeyBinding
+            Key="G"
+            Command="Save"
+            Modifiers="Control" />
+        <KeyBinding
+            Key="F4"
+            Command="Close"
+            Modifiers="Alt" />
+    </Window.InputBindings>
+    <DockPanel>
+        <Menu DockPanel.Dock="Top">
+            <MenuItem Header="_Archivo">
+                <MenuItem Header="_Nuevo">
+                    <MenuItem
+                        Command="New"
+                        CommandParameter="JSON"
+                        Header="_JSON"
+                        InputGestureText="Ctrl+J"
+                        ToolTip="Crear una plantilla JSON básica" />
+                    <MenuItem
+                        Command="New"
+                        CommandParameter="XML"
+                        Header="X_ML"
+                        InputGestureText="Ctrl+M"
+                        ToolTip="Crear una plantilla XML básica" />
+                </MenuItem>
+                <MenuItem
+                    Command="Open"
+                    Header="A_brir"
+                    InputGestureText="Ctrl+B"
+                    ToolTip="Abrir un archivo JSON o XML" />
+                <MenuItem
+                    Command="Save"
+                    Header="_Guardar"
+                    InputGestureText="Ctrl+G"
+                    ToolTip="Guardar el contenido actual" />
+                <Separator />
+                <MenuItem
+                    Command="Close"
+                    Header="_Salir"
+                    InputGestureText="Alt+F4"
+                    ToolTip="Salir de la aplicación" />
+            </MenuItem>
+        </Menu>
+        <!--
+            Muchos de los atributos del TextBox se pueden quitar: el interesante es
+            AcceptsReturn, para que se puedan escribir líneas en el mismo
+        -->
+        <TextBox
+            x:Name="TextBoxContent"
+            Margin="10"
+            HorizontalAlignment="Stretch"
+            VerticalAlignment="Stretch"
+            AcceptsReturn="True"
+            BorderThickness="0"
+            FontFamily="Consolas"
+            HorizontalScrollBarVisibility="Auto"
+            TextWrapping="Wrap"
+            VerticalScrollBarVisibility="Auto" />
+    </DockPanel>
+</Window>

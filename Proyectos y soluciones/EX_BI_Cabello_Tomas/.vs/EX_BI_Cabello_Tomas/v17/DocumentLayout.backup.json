@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tomas\\source\\repos\\EX_BI_Cabello_Tomas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{201AB9CC-CCCF-411D-8216-26089D2E9BE9}|EX_BI_Cabello_Tomas\\EX_BI_Cabello_Tomas.csproj|c:\\users\\tomas\\source\\repos\\ex_bi_cabello_tomas\\ex_bi_cabello_tomas\\styles\\botones.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{201AB9CC-CCCF-411D-8216-26089D2E9BE9}|EX_BI_Cabello_Tomas\\EX_BI_Cabello_Tomas.csproj|solutionrelative:ex_bi_cabello_tomas\\styles\\botones.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{201AB9CC-CCCF-411D-8216-26089D2E9BE9}|EX_BI_Cabello_Tomas\\EX_BI_Cabello_Tomas.csproj|c:\\users\\tomas\\source\\repos\\ex_bi_cabello_tomas\\ex_bi_cabello_tomas\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{201AB9CC-CCCF-411D-8216-26089D2E9BE9}|EX_BI_Cabello_Tomas\\EX_BI_Cabello_Tomas.csproj|solutionrelative:ex_bi_cabello_tomas\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{201AB9CC-CCCF-411D-8216-26089D2E9BE9}|EX_BI_Cabello_Tomas\\EX_BI_Cabello_Tomas.csproj|c:\\users\\tomas\\source\\repos\\ex_bi_cabello_tomas\\ex_bi_cabello_tomas\\styles\\letras.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{201AB9CC-CCCF-411D-8216-26089D2E9BE9}|EX_BI_Cabello_Tomas\\EX_BI_Cabello_Tomas.csproj|solutionrelative:ex_bi_cabello_tomas\\styles\\letras.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{201AB9CC-CCCF-411D-8216-26089D2E9BE9}|EX_BI_Cabello_Tomas\\EX_BI_Cabello_Tomas.csproj|c:\\users\\tomas\\source\\repos\\ex_bi_cabello_tomas\\ex_bi_cabello_tomas\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{201AB9CC-CCCF-411D-8216-26089D2E9BE9}|EX_BI_Cabello_Tomas\\EX_BI_Cabello_Tomas.csproj|solutionrelative:ex_bi_cabello_tomas\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Letras.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\EX_BI_Cabello_Tomas\\EX_BI_Cabello_Tomas\\Styles\\Letras.xaml",
+              "RelativeDocumentMoniker": "EX_BI_Cabello_Tomas\\Styles\\Letras.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\EX_BI_Cabello_Tomas\\EX_BI_Cabello_Tomas\\Styles\\Letras.xaml",
+              "RelativeToolTip": "EX_BI_Cabello_Tomas\\Styles\\Letras.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-28T19:19:37.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Botones.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\EX_BI_Cabello_Tomas\\EX_BI_Cabello_Tomas\\Styles\\Botones.xaml",
+              "RelativeDocumentMoniker": "EX_BI_Cabello_Tomas\\Styles\\Botones.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\EX_BI_Cabello_Tomas\\EX_BI_Cabello_Tomas\\Styles\\Botones.xaml",
+              "RelativeToolTip": "EX_BI_Cabello_Tomas\\Styles\\Botones.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-28T19:19:12.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\EX_BI_Cabello_Tomas\\EX_BI_Cabello_Tomas\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "EX_BI_Cabello_Tomas\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\EX_BI_Cabello_Tomas\\EX_BI_Cabello_Tomas\\MainWindow.xaml",
+              "RelativeToolTip": "EX_BI_Cabello_Tomas\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-28T19:10:16.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\EX_BI_Cabello_Tomas\\EX_BI_Cabello_Tomas\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "EX_BI_Cabello_Tomas\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\EX_BI_Cabello_Tomas\\EX_BI_Cabello_Tomas\\MainWindow.xaml.cs",
+              "RelativeToolTip": "EX_BI_Cabello_Tomas\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwEoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-28T19:10:13.342Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+C:\Users\tomas\source\repos\20_09_2024\01.XAMLFileBrowser\bin\Debug\net8.0-windows\01.XAMLFileBrowser.deps.json
+C:\Users\tomas\source\repos\20_09_2024\01.XAMLFileBrowser\bin\Debug\net8.0-windows\01.XAMLFileBrowser.dll
+C:\Users\tomas\source\repos\20_09_2024\01.XAMLFileBrowser\bin\Debug\net8.0-windows\01.XAMLFileBrowser.pdb
+C:\Users\tomas\source\repos\20_09_2024\01.XAMLFileBrowser\obj\Debug\net8.0-windows\UserControl1.g.cs
+C:\Users\tomas\source\repos\20_09_2024\01.XAMLFileBrowser\obj\Debug\net8.0-windows\01.XAMLFileBrowser_MarkupCompile.cache
+C:\Users\tomas\source\repos\20_09_2024\01.XAMLFileBrowser\obj\Debug\net8.0-windows\01.XAMLFileBrowser_MarkupCompile.lref
+C:\Users\tomas\source\repos\20_09_2024\01.XAMLFileBrowser\obj\Debug\net8.0-windows\UserControl1.baml
+C:\Users\tomas\source\repos\20_09_2024\01.XAMLFileBrowser\obj\Debug\net8.0-windows\01.XAMLFileBrowser.g.resources
+C:\Users\tomas\source\repos\20_09_2024\01.XAMLFileBrowser\obj\Debug\net8.0-windows\01.XAMLFileBrowser.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tomas\source\repos\20_09_2024\01.XAMLFileBrowser\obj\Debug\net8.0-windows\01.XAMLFileBrowser.AssemblyInfoInputs.cache
+C:\Users\tomas\source\repos\20_09_2024\01.XAMLFileBrowser\obj\Debug\net8.0-windows\01.XAMLFileBrowser.AssemblyInfo.cs
+C:\Users\tomas\source\repos\20_09_2024\01.XAMLFileBrowser\obj\Debug\net8.0-windows\01.XAMLFileBrowser.csproj.CoreCompileInputs.cache
+C:\Users\tomas\source\repos\20_09_2024\01.XAMLFileBrowser\obj\Debug\net8.0-windows\01.XAMLFileBrowser.dll
+C:\Users\tomas\source\repos\20_09_2024\01.XAMLFileBrowser\obj\Debug\net8.0-windows\refint\01.XAMLFileBrowser.dll
+C:\Users\tomas\source\repos\20_09_2024\01.XAMLFileBrowser\obj\Debug\net8.0-windows\01.XAMLFileBrowser.pdb
+C:\Users\tomas\source\repos\20_09_2024\01.XAMLFileBrowser\obj\Debug\net8.0-windows\ref\01.XAMLFileBrowser.dll

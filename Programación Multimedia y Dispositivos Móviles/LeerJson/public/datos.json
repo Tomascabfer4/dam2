@@ -1,0 +1,8 @@
+{
+    "clientes":[
+        {"id": 1, "nombre": "Juan Antonio", "apellido": "Fernández García"},
+        {"id": 2, "nombre": "María", "apellido": "López Grande"},
+        {"id": 3, "nombre": "Roberto", "apellido": "Rodríguez Lozano"},
+        {"id": 4, "nombre": "Lucía", "apellido": "Sánchez Mira"}
+    ]
+}

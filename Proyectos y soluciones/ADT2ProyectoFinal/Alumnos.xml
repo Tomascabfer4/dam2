@@ -1,0 +1,52 @@
+<alumnos>
+	<alumno id="0">
+		<nombre>Juan</nombre>
+		<apellidos>Perez Ortiz</apellidos>
+		<curso>2º DAM</curso>
+			<notas>
+				<accesoADatos>7</accesoADatos>
+				<hlc>6</hlc>
+				<serviciosYProcesos>5</serviciosYProcesos>
+			</notas>
+	</alumno>
+	<alumno id="1">
+		<nombre>Antonio</nombre>
+		<apellidos>Garcia Fernandez</apellidos>
+		<curso>2º DAM></curso>
+		<notas>
+			<accesoADatos>8</accesoADatos>
+			<hlc>4</hlc>
+			<serviciosYProcesos>6</serviciosYProcesos>
+		</notas>
+	</alumno>
+	<alumno id="2">
+		<nombre>Miguel</nombre>
+		<apellidos>Lopez Estepa</apellidos>
+		<curso>2º DAM></curso>
+		<notas>
+			<accesoADatos>7</accesoADatos>
+			<hlc>5</hlc>
+			<serviciosYProcesos>8</serviciosYProcesos>
+		</notas>
+	</alumno>
+	<alumno id="3">
+		<nombre>Daniel</nombre>
+		<apellidos>Osuna LLamas</apellidos>
+		<curso>2º DAM></curso>
+		<notas>
+			<accesoADatos>5</accesoADatos>
+			<hlc>9</hlc>
+			<serviciosYProcesos>5</serviciosYProcesos>
+		</notas>
+	</alumno>
+	<alumno id="4">
+		<nombre>Alfonso</nombre>
+		<apellidos>Castillo Moreno</apellidos>
+		<curso>2º DAM></curso>
+		<notas>
+			<accesoADatos>4</accesoADatos>
+			<hlc>3</hlc>
+			<serviciosYProcesos>5</serviciosYProcesos>
+		</notas>
+	</alumno>
+</alumnos>

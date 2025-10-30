@@ -1,0 +1,15 @@
+C:\Users\tomas\source\repos\24_10_2024\02_Mostrar_Dialogos\bin\Debug\02_Mostrar_Dialogos.exe.config
+C:\Users\tomas\source\repos\24_10_2024\02_Mostrar_Dialogos\bin\Debug\02_Mostrar_Dialogos.exe
+C:\Users\tomas\source\repos\24_10_2024\02_Mostrar_Dialogos\bin\Debug\02_Mostrar_Dialogos.pdb
+C:\Users\tomas\source\repos\24_10_2024\02_Mostrar_Dialogos\obj\Debug\02_Mostrar_Dialogos.csproj.AssemblyReference.cache
+C:\Users\tomas\source\repos\24_10_2024\02_Mostrar_Dialogos\obj\Debug\MainWindow.g.cs
+C:\Users\tomas\source\repos\24_10_2024\02_Mostrar_Dialogos\obj\Debug\App.g.cs
+C:\Users\tomas\source\repos\24_10_2024\02_Mostrar_Dialogos\obj\Debug\02_Mostrar_Dialogos_MarkupCompile.cache
+C:\Users\tomas\source\repos\24_10_2024\02_Mostrar_Dialogos\obj\Debug\02_Mostrar_Dialogos_MarkupCompile.lref
+C:\Users\tomas\source\repos\24_10_2024\02_Mostrar_Dialogos\obj\Debug\MainWindow.baml
+C:\Users\tomas\source\repos\24_10_2024\02_Mostrar_Dialogos\obj\Debug\02_Mostrar_Dialogos.g.resources
+C:\Users\tomas\source\repos\24_10_2024\02_Mostrar_Dialogos\obj\Debug\_02_Mostrar_Dialogos.Properties.Resources.resources
+C:\Users\tomas\source\repos\24_10_2024\02_Mostrar_Dialogos\obj\Debug\02_Mostrar_Dialogos.csproj.GenerateResource.cache
+C:\Users\tomas\source\repos\24_10_2024\02_Mostrar_Dialogos\obj\Debug\02_Mostrar_Dialogos.csproj.CoreCompileInputs.cache
+C:\Users\tomas\source\repos\24_10_2024\02_Mostrar_Dialogos\obj\Debug\02_Mostrar_Dialogos.exe
+C:\Users\tomas\source\repos\24_10_2024\02_Mostrar_Dialogos\obj\Debug\02_Mostrar_Dialogos.pdb

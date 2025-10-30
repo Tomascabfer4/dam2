@@ -1,0 +1,17 @@
+OJO!! En el método de cifrado que no presente la información cifrada separando
+bloque de 76 caracteres Base64, porque al pasarlo así como parámetro para el 
+descifrado da una excepción de relleno.
+Proponérselo tal cual a ver si se dan cuenta de esto.
+
+CIFRADO:
+Parámetro: Ejemplo de cadena a cifrar con RSA
+Resultado
+Texto cifrado codificado en base 64 como texto (esto varía en las diferentes ejecuciones por la utilización de sal):
+NiENgHLxQxwaS1CWlML3CpFv0T4Y2p9bQQTu4DjTrqYuekHVA1ZX0E2tPPJKjac5W9mJhb1rBlBIgLGAe4pzmy12ZctfXkHXQrF6AD0bywxRDsMiVobZ+DPo/+aXECviX15vRR7a1o4KXeSq+yqy4mpVjT2zc9MHbjZc8I7A4pc=
+
+DESCIFRADO:
+Parámetro: 
+NiENgHLxQxwaS1CWlML3CpFv0T4Y2p9bQQTu4DjTrqYuekHVA1ZX0E2tPPJKjac5W9mJhb1rBlBIgLGAe4pzmy12ZctfXkHXQrF6AD0bywxRDsMiVobZ+DPo/+aXECviX15vRR7a1o4KXeSq+yqy4mpVjT2zc9MHbjZc8I7A4pc=
+Resultado
+Ejemplo de cadena a cifrar con RSA
+

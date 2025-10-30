@@ -1,0 +1,17 @@
+CREAR PROYECTO --> ejercicioCasa
+-Componente datos
+-Componente lista
+
+Datos: nombreEmpresa, cif, email, dirección.
+
+Interfaz finca:
+id:number
+casa:boolean
+localidad:String
+habitaciones:number
+precio:number 
+nuevo:boolean
+
+Haciendo uso de la interfaz, declaramos una constante: 10 viviendas.
+
+En componente lista recorrer (*ngFor) los datos de la constante (array) del tipo lista.

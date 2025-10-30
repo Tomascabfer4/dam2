@@ -1,0 +1,29 @@
+<style>
+  .center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  </style>
+
+<style>
+  ul.navega li {
+        display: inline;
+        padding-right: 0.5em;
+  }
+</style>
+
+<h1 style="text-align: center;">GESTIÓN DE CLIENTES</h1>
+<ul class="navega">
+  <li>
+    <a href="#" routerLink="/RegistrarCliente"><strong>Registrar Cliente</strong></a>
+  </li>
+  <li>
+    <a href="#" routerLink="/ListadoClientes"><strong>Listado de Clientes</strong></a>
+  </li>
+</ul>
+
+<div class="center">
+  <img src="/assets/clientes.jpg" style="width: 40%; height: 40%;"/>
+</div>
+<router-outlet />

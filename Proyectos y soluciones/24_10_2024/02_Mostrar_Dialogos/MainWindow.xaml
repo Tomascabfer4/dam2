@@ -1,0 +1,112 @@
+﻿<Window
+    x:Class="_02_Mostrar_Dialogos.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:_02_Mostrar_Dialogos"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <Window.Resources>
+        <Style x:Key="EstiloTextBlock" TargetType="TextBlock">
+            <Setter Property="HorizontalAlignment" Value="Center" />
+            <Setter Property="VerticalAlignment" Value="Top" />
+            <Setter Property="FontSize" Value="20" />
+            <Setter Property="FontWeight" Value="Bold" />
+            <Setter Property="Margin" Value="0,10,0,0" />
+        </Style>
+        <Style x:Key="EstiloBotones" TargetType="Button">
+            <Setter Property="Margin" Value="10" />
+            <Setter Property="FontSize" Value="18" />
+        </Style>
+    </Window.Resources>
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition x:Name="PrimeraColumna" />
+            <ColumnDefinition x:Name="SegundaColumna" Width="250" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition x:Name="PrimeraFila" Height="50" />
+            <RowDefinition x:Name="SegundaFila" Height="50" />
+            <RowDefinition x:Name="TercerFila" Height="50" />
+            <RowDefinition x:Name="CuartaFila" Height="50" />
+            <RowDefinition x:Name="QuintaFila" Height="50" />
+            <RowDefinition x:Name="SextaFila" Height="50" />
+            <RowDefinition x:Name="SeptimaFila" Height="50" />
+            <RowDefinition x:Name="OctavaFila" Height="50" />
+            <RowDefinition x:Name="NovenaFila" Height="30" />
+        </Grid.RowDefinitions>
+        <TextBlock
+            x:Name="TituloUno"
+            Grid.Column="0"
+            Style="{StaticResource EstiloTextBlock}"
+            Text="MessageBox" />
+        <TextBlock
+            x:Name="TituloDos"
+            Grid.Column="1"
+            Style="{StaticResource EstiloTextBlock}"
+            Text="File/Save/Print Dialogs" />
+        <Button
+            x:Name="simple"
+            Grid.Row="1"
+            Grid.Column="0"
+            Content="Simple MessageBox"
+            Style="{StaticResource EstiloBotones}" Click="simple_Click" />
+        <Button
+            x:Name="withTitle"
+            Grid.Row="2"
+            Grid.Column="0"
+            Content="MessageBox with Title"
+            Style="{StaticResource EstiloBotones}" Click="withTitle_Click" />
+        <Button
+            x:Name="WithOwner"
+            Grid.Row="3"
+            Grid.Column="0"
+            Content="MessageBow with Owner"
+            Style="{StaticResource EstiloBotones}" Click="WithOwner_Click" />
+        <Button
+            x:Name="withTitleYesNo"
+            Grid.Row="4"
+            Grid.Column="0"
+            Content="MessageBox with Title, Yes and No Buttons"
+            Style="{StaticResource EstiloBotones}" Click="withTitleYesNo_Click" />
+        <Button
+            x:Name="withTitleYesNoCancel"
+            Grid.Row="5"
+            Grid.Column="0"
+            Content="MessageBox with Title, Yes, No and Cancel Buttons"
+            Style="{StaticResource EstiloBotones}" Click="withTitleYesNoCancel_Click" />
+        <Button
+            x:Name="withTitleYesNoIcon"
+            Grid.Row="6"
+            Grid.Column="0"
+            Content="MessageBox with Title, Icon, Yes and No Buttons"
+            Style="{StaticResource EstiloBotones}" Click="withTitleYesNoIcon_Click" />
+        <Button
+            x:Name="withTitleYesNoCanceliconOk"
+            Grid.Row="7"
+            Grid.Column="0"
+            Content="MessageBox with Title, Icon, OK and Cancel Buttons"
+            Style="{StaticResource EstiloBotones}" Click="withTitleYesNoCanceliconOk_Click" />
+        <Button
+            x:Name="OpenFileDialog"
+            Grid.Row="1"
+            Grid.Column="1"
+            Content="Open File Dialog"
+            Style="{StaticResource EstiloBotones}" Click="OpenFileDialog_Click" />
+        <Button
+            x:Name="SaveFileDialog"
+            Grid.Row="2"
+            Grid.Column="1"
+            Content="Save File Dialog"
+            Style="{StaticResource EstiloBotones}" Click="SaveFileDialog_Click" />
+        <Button
+            x:Name="PrintDialog"
+            Grid.Row="3"
+            Grid.Column="1"
+            Content="Print Dialog"
+            Style="{StaticResource EstiloBotones}" Click="PrintDialog_Click" />
+    </Grid>
+</Window>

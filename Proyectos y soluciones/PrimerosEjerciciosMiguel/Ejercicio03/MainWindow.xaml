@@ -1,0 +1,118 @@
+﻿<Window
+    x:Class="Ejercicio03.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:Ejercicio03"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <Grid>
+        <Label
+            x:Name="nombre"
+            Width="97"
+            Height="30"
+            Margin="194,125,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Content="NOMBRE"
+            FontSize="18" />
+        <Label
+            x:Name="nombre_Copiar"
+            Margin="194,173,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Content="APELLIDOS"
+            FontSize="18" />
+        <Label
+            x:Name="nombre_Copiar1"
+            Margin="195,217,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Content="NOTA"
+            FontSize="18"
+            RenderTransformOrigin="0.668,-0.853" />
+        <Button
+            x:Name="primero"
+            Width="87"
+            Height="54"
+            Margin="194,295,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Click="primero_Click"
+            Content="PRIMERO"
+            FontSize="18" />
+        <Button
+            x:Name="anterior"
+            Width="87"
+            Height="54"
+            Margin="313,295,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Click="anterior_Click"
+            Content="ANTERIOR"
+            FontSize="18" />
+        <Button
+            x:Name="siguiente"
+            Width="86"
+            Height="54"
+            Margin="444,295,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Click="siguiente_Click"
+            Content="SIGUIENTE"
+            FontSize="18" />
+        <Button
+            x:Name="ultimo"
+            Width="87"
+            Height="54"
+            Margin="556,295,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Click="ultimo_Click"
+            Content="ULTIMO"
+            FontSize="18" />
+        <TextBox
+            x:Name="primerTextbox"
+            Width="257"
+            Height="38"
+            Margin="386,125,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Background="LightPink"
+            BorderBrush="White"
+            TextWrapping="Wrap" />
+        <TextBox
+            x:Name="segundoTextbox"
+            Width="257"
+            Height="38"
+            Margin="386,173,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Background="LightPink"
+            BorderBrush="White"
+            TextWrapping="Wrap" />
+        <TextBox
+            x:Name="tercerTextbox"
+            Width="257"
+            Height="38"
+            Margin="386,217,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Background="LightPink"
+            BorderBrush="White"
+            TextWrapping="Wrap" />
+        <Button
+            x:Name="elegirRuta"
+            Width="92"
+            Height="54"
+            Margin="10,10,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Click="Button_Click"
+            Content="RUTA"
+            FontSize="18" />
+    </Grid>
+</Window>

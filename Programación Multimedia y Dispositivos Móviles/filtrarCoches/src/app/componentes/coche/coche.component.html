@@ -1,0 +1,7 @@
+<p>Seleccione la marca del coche: 
+    <select name="seleccionarCoches" [(ngModel)]="seleccionado">
+        <option *ngFor = "let marcascoche of marcascoches" [value]="marcascoche.marca">{{marcascoche.marca}}</option>
+    </select><br>
+    {{seleccionado}}
+</p>
+

@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ProyectoParaControl/1.0.0": {
+        "dependencies": {
+          "01.CuadroeImagen": "1.0.0"
+        },
+        "runtime": {
+          "ProyectoParaControl.dll": {}
+        }
+      },
+      "01.CuadroeImagen/1.0.0": {
+        "runtime": {
+          "01.CuadroeImagen.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ProyectoParaControl/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "01.CuadroeImagen/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

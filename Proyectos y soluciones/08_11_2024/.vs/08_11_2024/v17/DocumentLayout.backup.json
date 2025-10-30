@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tomas\\source\\repos\\08_11_2024\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7ABB29CC-12AE-47F4-9DE2-84787C6EE975}|01_ButtonEvents\\01_ButtonEvents.csproj|c:\\users\\tomas\\source\\repos\\08_11_2024\\01_buttonevents\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7ABB29CC-12AE-47F4-9DE2-84787C6EE975}|01_ButtonEvents\\01_ButtonEvents.csproj|solutionrelative:01_buttonevents\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\08_11_2024\\01_ButtonEvents\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "01_ButtonEvents\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\08_11_2024\\01_ButtonEvents\\MainWindow.xaml",
+              "RelativeToolTip": "01_ButtonEvents\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T19:21:10.085Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+﻿<Window
+    x:Class="_03_Expander.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:_03_Expander"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="350"
+    Height="200"
+    mc:Ignorable="d">
+    <Grid x:Name="RootGrid">
+        <!--  EJEMPLO 1  -->
+        <!--
+        <Expander
+            x:Name="ExpanderControl"
+            HorizontalAlignment="Left"
+            Header="Click to Expand">
+            <TextBlock
+                x:Name="TextBlockContent"
+                Margin="5"
+                FontSize="14"
+                FontWeight="Light"
+                Foreground="Black"
+                Text="This is an Expander control. Within this control, all contents will be wrapped. At run-time, you may expand or collapse this control. Type more text here to be typed. Jump around and hype."
+                TextWrapping="Wrap" />
+        </Expander>
+        -->
+
+        <!--  EJEMPLO 2  -->
+        <!--
+        <Expander
+            Name="ExpanderControl"
+            HorizontalAlignment="Left"
+            Background="DarkGray"
+            ExpandDirection="Down"
+            FontSize="20"
+            FontWeight="Bold"
+            Foreground="Lavender"
+            Header="Click to Expand"
+            IsExpanded="False">
+            <TextBlock TextWrapping="Wrap">
+                This is an Expander control. Within this control, all contents
+                will be wrapped. At run-time, you may expand or collapse this control. Type
+                more text here to be typed.Jump around and hype.
+            </TextBlock>
+        </Expander>-->
+        <!--  EJEMPLO 3  -->
+        <Expander
+            Name="ExpanderControl"
+            Width="350"
+            HorizontalAlignment="Left"
+            Background="LavenderBlush"
+            ExpandDirection="Down"
+            FontSize="20"
+            FontWeight="Bold"
+            Foreground="Green"
+            IsExpanded="False">
+            <Expander.Header>
+                <BulletDecorator>
+                    <BulletDecorator.Bullet>
+                        <Image Width="50" Source="Imagenes/homer.png" />
+                    </BulletDecorator.Bullet>
+                    <TextBlock Margin="20,0,0,0">Flower Header</TextBlock>
+                </BulletDecorator>
+            </Expander.Header>
+            <Expander.Content>
+                <ScrollViewer Height="100" VerticalAlignment="Top">
+                    <TextBlock
+                        FontSize="14"
+                        FontWeight="Light"
+                        Foreground="Black"
+                        TextWrapping="Wrap">
+                        This is an Expander control. Within this control, all
+                        contents will be wrapped.
+                        At run-time, you may expand or collapse this control. Type
+                        more text here to be typed.
+                        Jump around and hype. This is an Expander control. Within
+                        this control, all contents will be wrapped.
+                        At run-time, you may expand or collapse this control. Type
+                        more text here to be typed.
+                        Jump around and hype.
+                    </TextBlock>
+                </ScrollViewer>
+            </Expander.Content>
+        </Expander>
+
+    </Grid>
+</Window>

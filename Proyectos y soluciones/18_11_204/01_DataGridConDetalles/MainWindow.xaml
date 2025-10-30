@@ -1,0 +1,74 @@
+﻿<Window
+    x:Class="_01_DataGridConDetalles.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:_01_DataGridConDetalles"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <Grid>
+        <!--  EJEMPLO 1: DataTemplateSimple  -->
+        <!--<DataGrid Name="dgUsers" AutoGenerateColumns="False">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Binding="{Binding nombre}" Header="Nombre" />
+                    <DataGridTextColumn Binding="{Binding fecNac}" Header="Nacimiento" />
+                </DataGrid.Columns>
+                <DataGrid.RowDetailsTemplate>
+                    <DataTemplate>
+                        <TextBlock Margin="10" Text="{Binding detalle}" />
+                </DataTemplate>
+                </DataGrid.RowDetailsTemplate>
+            </DataGrid>-->
+
+        <!--  EJEMPLO 2: DataTemplate con imagenes  -->
+        <DataGrid Name="dgUsers" AutoGenerateColumns="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Binding="{Binding nombre}" Header="Nombre" />
+                <DataGridTextColumn Binding="{Binding fecNac}" Header="Nacimiento" />
+            </DataGrid.Columns>
+            <DataGrid.RowDetailsTemplate>
+                <DataTemplate>
+                    <DockPanel Background="GhostWhite">
+                        <Image
+                            Height="64"
+                            Margin="10"
+                            DockPanel.Dock="Left"
+                            Source="{Binding imageurl}" />
+                        <Grid Margin="0,10">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <TextBlock FontWeight="Bold" Text="ID: " />
+                            <TextBlock Grid.Column="1" Text="{Binding id}" />
+                            <TextBlock
+                                Grid.Row="1"
+                                FontWeight="Bold"
+                                Text="Nombre: " />
+                            <TextBlock
+                                Grid.Row="1"
+                                Grid.Column="1"
+                                Text="{Binding nombre}" />
+                            <TextBlock
+                                Grid.Row="2"
+                                FontWeight="Bold"
+                                Text="Nacimiento: " />
+                            <TextBlock
+                                Grid.Row="2"
+                                Grid.Column="1"
+                                Text="{Binding fecNac}" />
+                        </Grid>
+                    </DockPanel>
+                </DataTemplate>
+            </DataGrid.RowDetailsTemplate>
+        </DataGrid>
+    </Grid>
+</Window>

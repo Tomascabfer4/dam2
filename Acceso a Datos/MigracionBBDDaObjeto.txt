@@ -1,0 +1,16 @@
+Crear un nuevo app.config(Archivo de configuración de aplicaciones) y añadir lo siguiente.
+<configuration>
+	<connectionStrings>
+		<add name="DefaultConnection"
+		connectionString="server=localhost;port=3306;database=NOMBREBBDD;user=root;password=root" providerName="MySql.Data.MySqlClient" />
+	</connectionStrings>
+</configuration>
+
+Para generar el modelo desde base de datos.
+Scaffold-DbContext "server=localhost;port=3306;database=efclientesfacturas;user=root;password=root" Pomelo.EntityFrameworkCore.MySql -OutputDir Modelo
+
+Dependencias necesarias:
+Microsoft.EntityFrameworkCore(8.0.11)
+Microsoft.EntityFrameworkCore.Design(8.0.11)
+Microsoft.EntityFrameworkCore.Tools(8.0.11)
+Pomelo.EntityFrameworkCore.MySql(8.0.2)

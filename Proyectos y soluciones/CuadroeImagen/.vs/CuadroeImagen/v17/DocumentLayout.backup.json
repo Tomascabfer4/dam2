@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tomas\\source\\repos\\CuadroeImagen\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE5304C6-F3B6-497F-B3E8-6EB55F1871E0}|01.CuadroeImagen\\01.CuadroeImagen.csproj|c:\\users\\tomas\\source\\repos\\cuadroeimagen\\01.cuadroeimagen\\usercontrol1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE5304C6-F3B6-497F-B3E8-6EB55F1871E0}|01.CuadroeImagen\\01.CuadroeImagen.csproj|solutionrelative:01.cuadroeimagen\\usercontrol1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CB9AF16-D645-4DDB-B6CF-70E7786124B3}|ProyectoParaControl\\ProyectoParaControl.csproj|c:\\users\\tomas\\source\\repos\\cuadroeimagen\\proyectoparacontrol\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CB9AF16-D645-4DDB-B6CF-70E7786124B3}|ProyectoParaControl\\ProyectoParaControl.csproj|solutionrelative:proyectoparacontrol\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CB9AF16-D645-4DDB-B6CF-70E7786124B3}|ProyectoParaControl\\ProyectoParaControl.csproj|c:\\users\\tomas\\source\\repos\\cuadroeimagen\\proyectoparacontrol\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6CB9AF16-D645-4DDB-B6CF-70E7786124B3}|ProyectoParaControl\\ProyectoParaControl.csproj|solutionrelative:proyectoparacontrol\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE5304C6-F3B6-497F-B3E8-6EB55F1871E0}|01.CuadroeImagen\\01.CuadroeImagen.csproj|c:\\users\\tomas\\source\\repos\\cuadroeimagen\\01.cuadroeimagen\\usercontrol1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EE5304C6-F3B6-497F-B3E8-6EB55F1871E0}|01.CuadroeImagen\\01.CuadroeImagen.csproj|solutionrelative:01.cuadroeimagen\\usercontrol1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\CuadroeImagen\\ProyectoParaControl\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ProyectoParaControl\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\CuadroeImagen\\ProyectoParaControl\\MainWindow.xaml",
+              "RelativeToolTip": "ProyectoParaControl\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-09-23T17:00:22.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\CuadroeImagen\\ProyectoParaControl\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ProyectoParaControl\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\CuadroeImagen\\ProyectoParaControl\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ProyectoParaControl\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T17:00:21.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserControl1.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\CuadroeImagen\\01.CuadroeImagen\\UserControl1.xaml",
+              "RelativeDocumentMoniker": "01.CuadroeImagen\\UserControl1.xaml",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\CuadroeImagen\\01.CuadroeImagen\\UserControl1.xaml",
+              "RelativeToolTip": "01.CuadroeImagen\\UserControl1.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-09-20T19:17:23.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserControl1.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\CuadroeImagen\\01.CuadroeImagen\\UserControl1.xaml.cs",
+              "RelativeDocumentMoniker": "01.CuadroeImagen\\UserControl1.xaml.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\CuadroeImagen\\01.CuadroeImagen\\UserControl1.xaml.cs",
+              "RelativeToolTip": "01.CuadroeImagen\\UserControl1.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-20T19:17:23.233Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

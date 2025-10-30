@@ -1,0 +1,6 @@
+Nombre: Juan
+Apellidos: González Marín
+Nota: 8
+Nombre: María
+Apellidos: Montes García
+Nota: 9

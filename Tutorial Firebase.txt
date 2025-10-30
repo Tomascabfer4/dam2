@@ -1,0 +1,59 @@
+Cuando este creado el proyecto de Firebase le damos a  Web
+Creamos Firestore Database en europa.
+Entramos a reglas y lo cambiamos a true para poder acceder
+
+Aqui podemos agregar colecciones y documentos.
+
+Instalar firebase en proyecto, comandos:
+npm install @angular/fire --save
+npm install -g firebase-tools
+
+Añadir a enviroment.ts y enviroment.prod.ts:
+firebaseConfig: {
+    apiKey: "AIzaSyBnotxhEG8sFKbYDE9nau7UyB4tGyXIHio",
+    authDomain: "almacenhw25-00.firebaseapp.com",
+    projectId: "almacenhw25-00",
+    storageBucket: "almacenhw25-00.firebasestorage.app",
+    messagingSenderId: "528591102927",
+    appId: "1:528591102927:web:d341c35636909d1a7b28ba",
+    measurementId: "G-FTRDSN3YKS"
+  }
+
+Añadir importaciones al main.ts:
+import { provideFirebaseApp, initializeApp } from '@angular/fire/app';
+import { getFirestore, provideFirestore } from '@angular/fire/firestore';
+//import { provideStorage, getStorage} from '@angular/fire/storage';
+import { environment  } from './environments/environment.prod';
+
+Añadir en los providers de main.ts:
+provideFirebaseApp(() => initializeApp( environment.firebaseConfig )),
+provideFirestore(() => getFirestore()),
+
+Creamos un servicio datos en el proyecto:
+Importar: 
+import { Firestore, collectionData, collection } from '@angular/fire/firestore';
+import { Observable } from 'rxjs';
+
+constructor(private firestore: Firestore) { }
+
+  getDatos(): Observable<any>{
+    const ref = collection(this.firestore, 'hardware');
+    return collectionData(ref, { idField: 'id' }) as Observable<any[]>;
+  }
+
+Nos dirigimos al home.page.ts:
+Importamos el servicio creado: 
+import { DatosService } from '../datos.service';
+
+Creamos array para la coleccion de la base de datos firebase y el metodo para obtener los datos:
+stock: any[] = [];
+  
+  constructor(private datos: DatosService) {
+
+    this.datos.getDatos().subscribe((data)=> {
+      this.stock = data;
+      console.log('Datos obtenidos de Firestore: ',data);
+    })
+
+  } 
+

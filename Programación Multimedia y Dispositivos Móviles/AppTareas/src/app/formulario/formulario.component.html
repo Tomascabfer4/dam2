@@ -1,0 +1,21 @@
+<div class="card">
+    <div class="card-body">
+        <form (submit)="addTarea(titulo, descripcion, prioridad)">
+            <div class="form-group">
+                <input type="text" class="form-control" placeholder="Título de tarea" #titulo/>
+            </div>
+            <br>
+            <div class="form-group">
+                <textarea class="form-control" id="" cols="30" rows="10" placeholder="Descripción de la tarea" #descripcion></textarea>
+            </div>
+            <br>
+            <div class="form-group">
+                <input type="checkbox" #prioridad /> Prioridad
+            </div>
+            <br>
+            <button class="btn btn-primary btn-lg btn-block">
+                Enviar
+            </button>
+        </form>
+    </div>
+</div>

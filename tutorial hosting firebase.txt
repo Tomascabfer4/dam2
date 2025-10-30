@@ -1,0 +1,12 @@
+1.-ionic build --prod
+2.-npm install -g firebase-tools
+3.-firebase login
+4.-firebase init
+5.-Seleccionamos hosting
+6.-Using a existing Project
+7.-proyectoobras-52b57 (proyectoObras)
+8.-www
+9.-y
+10.-n
+11.-n
+12.-firebase deploy

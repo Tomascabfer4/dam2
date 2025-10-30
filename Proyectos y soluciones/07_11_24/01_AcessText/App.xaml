@@ -1,0 +1,8 @@
+﻿<Application
+    x:Class="_01_AcessText.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:_01_AcessText"
+    StartupUri="MainWindow.xaml">
+    <Application.Resources />
+</Application>

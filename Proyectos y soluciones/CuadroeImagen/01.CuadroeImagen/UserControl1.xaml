@@ -1,0 +1,14 @@
+<UserControl x:Class="_01.CuadroeImagen.UserControl1"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:_01.CuadroeImagen"
+             mc:Ignorable="d" 
+             d:DesignHeight="294.152" d:DesignWidth="594.61" Background="Black">
+    <Grid>
+        <CheckBox x:Name="tick" Content="CheckBox" HorizontalAlignment="Left" Margin="166,0,0,0" VerticalAlignment="Center" Checked="tick_Checked" IsChecked="False" IsThreeState="True"/>
+        <Image x:Name="imagen" HorizontalAlignment="Left" Height="164" Margin="273,0,0,0" VerticalAlignment="Center" Width="291" Source="/01.CuadroeImagen;component/spider.jpeg" RenderTransformOrigin="0.572,1.175"/>
+
+    </Grid>
+</UserControl>

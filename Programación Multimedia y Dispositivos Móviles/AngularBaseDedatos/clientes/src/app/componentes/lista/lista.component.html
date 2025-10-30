@@ -1,0 +1,9 @@
+<h2>Lista de Clientes Acuales</h2>
+<div *ngIf="usuarios.length > 0; else sinDatos">   
+   <app-cliente *ngFor="let usuario of usuarios" [clienteActual]="usuario"></app-cliente>
+  </div>
+  
+  <ng-template #sinDatos>
+    <p>No hay datos disponibles.</p>
+  </ng-template>
+

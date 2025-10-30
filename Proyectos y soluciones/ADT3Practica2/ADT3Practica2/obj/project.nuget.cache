@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "1c9O0/d9pX8=",
+  "success": true,
+  "projectFilePath": "G:\\Mi unidad\\DAM2\\Proyectos y soluciones\\ADT3Practica2\\ADT3Practica2\\ADT3Practica2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tomas\\.nuget\\packages\\litedb\\5.0.21\\litedb.5.0.21.nupkg.sha512",
+    "C:\\Users\\tomas\\.nuget\\packages\\system.buffers\\4.5.1\\system.buffers.4.5.1.nupkg.sha512"
+  ],
+  "logs": []
+}

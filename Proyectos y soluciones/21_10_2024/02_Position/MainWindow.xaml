@@ -1,0 +1,41 @@
+﻿<Window
+    x:Class="_02_Position.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:_02_Position"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="WPF Window Sample"
+    Width="440"
+    Height="200"
+    Left="500"
+    SizeToContent="WidthAndHeight"
+    Top="500"
+    WindowStartupLocation="CenterScreen"
+    mc:Ignorable="d">
+    <Grid x:Name="MainGrid">
+        <Button
+            x:Name="FirstButton"
+            Width="80"
+            Height="32"
+            Margin="120,10,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Content="Button" />
+        <TextBox
+            x:Name="TextBoxUserInput"
+            Width="102"
+            Height="32"
+            Margin="10,10,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top" />
+        <ListBox
+            x:Name="ListBoxListOfItems"
+            Width="190"
+            Height="97"
+            Margin="10,50,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Background="LightBlue" />
+    </Grid>
+</Window>

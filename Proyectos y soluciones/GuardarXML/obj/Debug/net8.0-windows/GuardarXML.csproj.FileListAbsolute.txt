@@ -1,0 +1,40 @@
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\bin\Debug\net8.0-windows\GuardarXML.exe
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\bin\Debug\net8.0-windows\GuardarXML.deps.json
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\bin\Debug\net8.0-windows\GuardarXML.runtimeconfig.json
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\bin\Debug\net8.0-windows\GuardarXML.dll
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\bin\Debug\net8.0-windows\GuardarXML.pdb
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\obj\Debug\net8.0-windows\GuardarXML_MarkupCompile.cache
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\obj\Debug\net8.0-windows\GuardarXML_MarkupCompile.lref
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\obj\Debug\net8.0-windows\GuardarXML.g.resources
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\obj\Debug\net8.0-windows\GuardarXML.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\obj\Debug\net8.0-windows\GuardarXML.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\obj\Debug\net8.0-windows\GuardarXML.AssemblyInfo.cs
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\obj\Debug\net8.0-windows\GuardarXML.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\obj\Debug\net8.0-windows\GuardarXML.dll
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\obj\Debug\net8.0-windows\refint\GuardarXML.dll
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\obj\Debug\net8.0-windows\GuardarXML.pdb
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\obj\Debug\net8.0-windows\GuardarXML.genruntimeconfig.cache
+C:\Users\usuario\Desktop\PROYECTOS LOCALES DE ACCESO A DATOS\Tema 2 ficheros\GuardarXML\obj\Debug\net8.0-windows\ref\GuardarXML.dll
+C:\Users\tomas\source\repos\GuardarXML\bin\Debug\net8.0-windows\GuardarXML.exe
+C:\Users\tomas\source\repos\GuardarXML\bin\Debug\net8.0-windows\GuardarXML.deps.json
+C:\Users\tomas\source\repos\GuardarXML\bin\Debug\net8.0-windows\GuardarXML.runtimeconfig.json
+C:\Users\tomas\source\repos\GuardarXML\bin\Debug\net8.0-windows\GuardarXML.dll
+C:\Users\tomas\source\repos\GuardarXML\bin\Debug\net8.0-windows\GuardarXML.pdb
+C:\Users\tomas\source\repos\GuardarXML\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\tomas\source\repos\GuardarXML\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\tomas\source\repos\GuardarXML\obj\Debug\net8.0-windows\GuardarXML_MarkupCompile.cache
+C:\Users\tomas\source\repos\GuardarXML\obj\Debug\net8.0-windows\GuardarXML_MarkupCompile.lref
+C:\Users\tomas\source\repos\GuardarXML\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\tomas\source\repos\GuardarXML\obj\Debug\net8.0-windows\GuardarXML.g.resources
+C:\Users\tomas\source\repos\GuardarXML\obj\Debug\net8.0-windows\GuardarXML.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tomas\source\repos\GuardarXML\obj\Debug\net8.0-windows\GuardarXML.AssemblyInfoInputs.cache
+C:\Users\tomas\source\repos\GuardarXML\obj\Debug\net8.0-windows\GuardarXML.AssemblyInfo.cs
+C:\Users\tomas\source\repos\GuardarXML\obj\Debug\net8.0-windows\GuardarXML.csproj.CoreCompileInputs.cache
+C:\Users\tomas\source\repos\GuardarXML\obj\Debug\net8.0-windows\GuardarXML.dll
+C:\Users\tomas\source\repos\GuardarXML\obj\Debug\net8.0-windows\refint\GuardarXML.dll
+C:\Users\tomas\source\repos\GuardarXML\obj\Debug\net8.0-windows\GuardarXML.pdb
+C:\Users\tomas\source\repos\GuardarXML\obj\Debug\net8.0-windows\GuardarXML.genruntimeconfig.cache
+C:\Users\tomas\source\repos\GuardarXML\obj\Debug\net8.0-windows\ref\GuardarXML.dll
